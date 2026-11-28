@@ -1,4 +1,4 @@
-/* v13.2 PROEF: POST /chat/koppel en /chat (zie chat.js, Workers AI via env.AI). Pas live na GO. */
+/* v13.4: GET /pending geeft ook open chat-kaarten (chat/klaar) terug; beslissing/gevoelig = voorOwner. v13.2 PROEF: POST /chat/koppel en /chat (zie chat.js, Workers AI via env.AI). Pas live na GO. */
 /* Fien relay v13 — nieuwe, losse Worker naast de bestaande. De webhook-sleutel staat alleen hier (secret), niet in de app.
    POST /foto?id=FA-…&pin=…   body = foto (image/*, max 8 MB) → R2 foto/<id>
    POST /verzoek              JSON {id,pin,idee,link,fotoLink,tijd,appVersie,test,foto:true} → één keer door naar de Fien-routine (dedupe op id)
@@ -11,7 +11,7 @@
    als er geen ai-results/<id>.json komt. GET /pending en POST /pending/klaar met Authorization: Bearer FIEN_PENDING_KEY. */
 import {zetOpSite,siteStatus} from './sitezet.js';
 import {bewaar,lees,doorsturen,herkansing,pending,sleutelOk} from './durable.js';
-import {koppel,chat,klaarzet,lijst,zetStatus} from './chat.js';
+import {koppel,chat,klaarzet,lijst,zetStatus,chatOpen} from './chat.js';
 const ORIGIN='https://actiontakers.github.io',SITE='https://bubblybakery.nl/';
 const MAX={idee:500,link:500,fotoLink:500,tijd:40,appVersie:20,receptId:40,recept:2500};const FOTO_MAX=8*1024*1024,WEEK=7*864e5;
 const hits=new Map();const DEF_ORIGIN='https://fien-relay-v13.bubblybakery.workers.dev';
@@ -32,7 +32,10 @@ export default{
    if(req.method!=='POST')return R(405,{ok:false,e:'method'});if(!await sleutelOk(req,env))return R(401,{ok:false,e:'sleutel'});return zetStatus(req,env,R)}
   if(u.pathname==='/pending'||u.pathname==='/pending/klaar'){const H={'Content-Type':'application/json','Cache-Control':'no-store'};
    if(!await sleutelOk(req,env))return new Response('{"ok":false,"e":"sleutel"}',{status:401,headers:H});
-   if(u.pathname==='/pending'&&req.method==='GET'){const l=await pending(env,id=>fotoUrl(env,u.origin,id),u.searchParams.get('alle')==='1');return new Response(JSON.stringify({ok:true,aantal:l.length,verzoeken:l}),{headers:H})}
+   if(u.pathname==='/pending'&&req.method==='GET'){const alle=u.searchParams.get('alle')==='1';const l=await pending(env,id=>fotoUrl(env,u.origin,id),alle);
+    /* v13.3: ook de chat-kaarten die Suzan met 📌 heeft klaargezet. 'aantal' blijft alleen verzoeken (oude routines); 'totaal' telt alles. */
+    const c=u.searchParams.get('chat')==='0'?[]:await chatOpen(env,alle);const vo=c.filter(x=>x.voorOwner&&x.status!=='uitgewerkt').length;
+    return new Response(JSON.stringify({ok:true,aantal:l.length,verzoeken:l,aantalChat:c.length,chat:c,voorOwner:vo,totaal:l.length+c.length}),{headers:H})}
    if(u.pathname==='/pending/klaar'&&req.method==='POST'){let b;try{b=await req.json()}catch{return new Response('{"ok":false,"e":"json"}',{status:400,headers:H})}
     if(!/^FA-[A-Z0-9]{2,24}$/.test(b.id||''))return new Response('{"ok":false,"e":"id"}',{status:400,headers:H});const r=await lees(env,b.id);if(!r)return new Response('{"ok":false,"e":"onbekend"}',{status:404,headers:H});
     r.status=b.status==='opgegeven'?'opgegeven':'klaar';r.volgende=0;r.klaar=new Date().toISOString();await bewaar(env,r);return new Response(JSON.stringify({ok:true,id:r.id,status:r.status}),{headers:H})}

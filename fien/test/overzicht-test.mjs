@@ -1,0 +1,20 @@
+// node fien/test/overzicht-test.mjs — "heb je al" en de catalogus (geen netwerk)
+import fs from 'node:fs';import vm from 'node:vm';import path from 'node:path';import {fileURLToPath} from 'node:url';
+const dir=path.dirname(fileURLToPath(import.meta.url)),root=path.join(dir,'..');
+const ctx={VIEWS:{},module:{exports:{}},console};vm.createContext(ctx);vm.runInContext(fs.readFileSync(path.join(root,'overzicht.js'),'utf8'),ctx);
+const {ovZoek,ovKort}=ctx.module.exports;const cat=JSON.parse(fs.readFileSync(path.join(root,'catalogus.json'),'utf8'));
+let ok=0,n=0;const t=(c,m)=>{n++;if(c)ok++;else console.log('FOUT',m)};
+const z=q=>(ovZoek(q,cat)||{}).naam||null;
+t(z('Heb je een recept voor pepernoten')==='Pepernoten','pepernoten → al op de site');
+t(z('kruidnoten graag')==='Kruidnoten','kruidnoten → al in app');
+t(z('Ik wil boterkoek bakken')==='Boterkoek','boterkoek');
+t(z('appeltaart')==='Klassieke Hollandse appeltaart','hoofdwoord appeltaart');
+t(z('Hartige taart met prei')==='Hartige taart met prei, spek en kaas','deel van een lange naam');
+t(z('een taart voor kerst')===null&&z('iets met appel en kaneel')===null&&z('chocolade cake')===null,'algemene wens → geen melding');
+t(z('')===null&&ovZoek('pepernoten',null)===null,'leeg of geen catalogus → niets');
+t(cat.recepten.length>=50&&cat.blogs.length>=20,'catalogus heeft recepten en blogs');
+const alles=JSON.stringify(cat);t(!/FA-[A-Z0-9]{4}/.test(JSON.stringify(cat.recepten.map(r=>r.naam)))&&!/gabri|owner|prepared/i.test(alles),'geen codes of namen achter de schermen in de namen');
+t(cat.recepten.every(r=>r.waar.length&&r.waar.every(w=>['site','app','drive'].includes(w))),'elke regel weet waar hij staat');
+t(new Set(cat.recepten.map(r=>r.naam.toLowerCase().replace(/[’']/g,''))).size===cat.recepten.length,'geen dubbele namen');
+t(ovKort('Taak: receptkaart pepernoten online zetten')==='Receptkaart pepernoten online zetten','kaarttekst zonder "Taak:"');
+console.log(`${ok}/${n}`);process.exit(ok===n?0:1);

@@ -1,0 +1,687 @@
+{
+ "gemaakt": "2026-11-28T16:41:47Z",
+ "recepten": [
+  {
+   "naam": "Aardbeienslagroom",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/recepten/aardbeienslagroom/"
+  },
+  {
+   "naam": "Apfelstrudel met bladerdeeg",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-PGSVDL"
+  },
+  {
+   "naam": "Appelbeignets",
+   "waar": [
+    "drive"
+   ]
+  },
+  {
+   "naam": "Appelkruimelcake",
+   "waar": [
+    "app",
+    "drive"
+   ],
+   "app": "FA-GHKAHO"
+  },
+  {
+   "naam": "Banana Bread Traybake",
+   "waar": [
+    "site",
+    "drive"
+   ],
+   "site": "https://bubblybakery.nl/recepten/banana-bread-traybake/"
+  },
+  {
+   "naam": "Banana Chocolate Chip Muffins",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/recepten/banana-chocolate-chip-muffins/"
+  },
+  {
+   "naam": "Basis Vanille Muffins",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/recepten/vanille-muffins/"
+  },
+  {
+   "naam": "Berry Yoghurt Traybake",
+   "waar": [
+    "site",
+    "drive"
+   ],
+   "site": "https://bubblybakery.nl/recepten/berry-yoghurt-traybake/"
+  },
+  {
+   "naam": "Bitterkoekjes",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-0RJ4Q6"
+  },
+  {
+   "naam": "Bolo di Cashupete",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/recepten/bolo-di-cashupete/"
+  },
+  {
+   "naam": "Boterkoek",
+   "waar": [
+    "app",
+    "drive"
+   ],
+   "app": "FA-7WNBTK"
+  },
+  {
+   "naam": "Brosse pindakoeken",
+   "waar": [
+    "app",
+    "drive"
+   ],
+   "app": "FA-F94C7V"
+  },
+  {
+   "naam": "Bubbly Granola Basis",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/recepten/granola/"
+  },
+  {
+   "naam": "Cheesy Crunch Squares",
+   "waar": [
+    "site",
+    "drive"
+   ],
+   "site": "https://bubblybakery.nl/recepten/cheesy-crunch-squares/"
+  },
+  {
+   "naam": "Chocolade Muffins",
+   "waar": [
+    "site",
+    "drive"
+   ],
+   "site": "https://bubblybakery.nl/recepten/chocolade-muffins/"
+  },
+  {
+   "naam": "Chocoladezoenen",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-R0IP5R"
+  },
+  {
+   "naam": "Chocolate Chip Cookies",
+   "waar": [
+    "site",
+    "app",
+    "drive"
+   ],
+   "site": "https://bubblybakery.nl/recepten/chocolate-chip-cookies/",
+   "app": "FA-QD5PF4"
+  },
+  {
+   "naam": "Ciabatta",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/recepten/ciabatta/"
+  },
+  {
+   "naam": "Dotcakes met Discodip",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/recepten/dotcakes-met-discodip/"
+  },
+  {
+   "naam": "Frambozen-Witte Chocolade Blondies",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/recepten/frambozen-witte-chocolade-blondies/"
+  },
+  {
+   "naam": "Frambozencake met Witte Chocolade",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/recepten/frambozencake-met-witte-chocolade/"
+  },
+  {
+   "naam": "Frisse Appelcake",
+   "waar": [
+    "app",
+    "drive"
+   ],
+   "app": "FA-11HN2R"
+  },
+  {
+   "naam": "Frisse sinaasappelcake",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/recepten/frisse-sinaasappelcake/"
+  },
+  {
+   "naam": "Gevuld speculaas",
+   "waar": [
+    "drive"
+   ]
+  },
+  {
+   "naam": "Hartige taart met prei, spek en kaas",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-PGMHGZ"
+  },
+  {
+   "naam": "Havermout Honing Traybake",
+   "waar": [
+    "site",
+    "drive"
+   ],
+   "site": "https://bubblybakery.nl/recepten/oat-honey-breakfast-traybake/"
+  },
+  {
+   "naam": "Japanse cheesecake",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-3Z8VAB"
+  },
+  {
+   "naam": "Kaas-uienbrood",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/recepten/kaas-uienbrood/"
+  },
+  {
+   "naam": "Kaasfondue in een zelfgebakken broodbol",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-OVEY4V"
+  },
+  {
+   "naam": "Kaneelbrood",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/recepten/kaneelbrood/"
+  },
+  {
+   "naam": "Kaneelkoeken",
+   "waar": [
+    "site",
+    "drive"
+   ],
+   "site": "https://bubblybakery.nl/recepten/kaneelkoeken/"
+  },
+  {
+   "naam": "Kerstkransjes",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-I6UFBY"
+  },
+  {
+   "naam": "Kerststol",
+   "waar": [
+    "drive"
+   ]
+  },
+  {
+   "naam": "Klassieke Hollandse appeltaart",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-O8WXWV"
+  },
+  {
+   "naam": "Kokosbollen",
+   "waar": [
+    "drive"
+   ]
+  },
+  {
+   "naam": "Kokosmakronen",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-11AJ5V"
+  },
+  {
+   "naam": "Kruidnoten",
+   "waar": [
+    "app",
+    "drive"
+   ],
+   "app": "FA-WIRAK5"
+  },
+  {
+   "naam": "Kruimeldeeg",
+   "waar": [
+    "app",
+    "drive"
+   ],
+   "app": "FA-GHGYNW"
+  },
+  {
+   "naam": "Lamington Love Bites",
+   "waar": [
+    "site",
+    "drive"
+   ],
+   "site": "https://bubblybakery.nl/recepten/lamington/"
+  },
+  {
+   "naam": "Luchtig Pizzadeeg",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/recepten/pizzadeeg/"
+  },
+  {
+   "naam": "Luchtig Sesam Breekbrood",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/recepten/luchtig-sesam-breekbrood/"
+  },
+  {
+   "naam": "Madeleines",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/recepten/madeleines/"
+  },
+  {
+   "naam": "No-Knead Focaccia",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/recepten/no-knead-focaccia/"
+  },
+  {
+   "naam": "Olijfbroodjes met rozemarijn",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-OVV32J"
+  },
+  {
+   "naam": "Oma's Cake",
+   "waar": [
+    "site",
+    "drive"
+   ],
+   "site": "https://bubblybakery.nl/recepten/omas-cake/"
+  },
+  {
+   "naam": "Pecan pie met karamel",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-GHDUJN"
+  },
+  {
+   "naam": "Pepernoten",
+   "waar": [
+    "site",
+    "app"
+   ],
+   "site": "https://bubblybakery.nl/recepten/pepernoten/",
+   "app": "FA-8NPNTK"
+  },
+  {
+   "naam": "Pistache-kaneelbroodjes met croissant-twist",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-OVTH3B"
+  },
+  {
+   "naam": "Retro Bananenbrood",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/recepten/retro-bananenbrood/"
+  },
+  {
+   "naam": "Roomkaasfrosting",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/recepten/roomkaasfrosting/"
+  },
+  {
+   "naam": "Rustiek Volkoren Brood",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/recepten/rustiek-volkoren-brood/"
+  },
+  {
+   "naam": "Rustiek Wit Brood",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/recepten/rustiek-wit-brood/"
+  },
+  {
+   "naam": "Sachertorte met abrikozenjam",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-GISDVV"
+  },
+  {
+   "naam": "Soesjes",
+   "waar": [
+    "drive"
+   ]
+  },
+  {
+   "naam": "Speculaas-boterkoek met amandelschaafsel",
+   "waar": [
+    "app",
+    "drive"
+   ],
+   "app": "FA-CBHPYV"
+  },
+  {
+   "naam": "Superzachte Witte Bakkersbolletjes",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/recepten/witte-bolletjes/"
+  },
+  {
+   "naam": "Taaitaai",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-WIQQW1"
+  },
+  {
+   "naam": "Tulband",
+   "waar": [
+    "drive"
+   ]
+  },
+  {
+   "naam": "Vanille Luchtcake Basis",
+   "waar": [
+    "site",
+    "drive"
+   ],
+   "site": "https://bubblybakery.nl/recepten/vanille-cake/"
+  },
+  {
+   "naam": "Vanillecake",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-0USNAY"
+  },
+  {
+   "naam": "Wortelcake",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-0URQI9"
+  },
+  {
+   "naam": "Yoghurt citroen cake",
+   "waar": [
+    "drive"
+   ]
+  },
+  {
+   "naam": "Zandkoekjes",
+   "waar": [
+    "site",
+    "drive"
+   ],
+   "site": "https://bubblybakery.nl/recepten/zandkoekjes/"
+  },
+  {
+   "naam": "Zonsondergangtaart",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-3ZC9IS"
+  }
+ ],
+ "blogs": [
+  {
+   "naam": "5 Bakingrediënten Die Je Altijd In Huis Moet Hebben",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/blog/5-bakingredienten-altijd-in-huis/"
+  },
+  {
+   "naam": "5 Baktools Die Jouw Baksels Merkbaar Beter Maken",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/blog/5-baktools-die-het-verschil-maken/"
+  },
+  {
+   "naam": "Aloe vera bitter of slijmerig in je baksel? Zo los je het op",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-I6OFH0"
+  },
+  {
+   "naam": "Appelstukjes zakken naar de bodem van je cake? Zo los je het op",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-QXL1J1"
+  },
+  {
+   "naam": "Baksessie Met Kinderen: Alles Wat Fout Kon Gaan, Ging Fout",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/blog/baksessie-met-kinderen-alles-wat-fout-kon-gaan/"
+  },
+  {
+   "naam": "Beslag Te Dun: 4 Oorzaken en Hoe Je Het Redt",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/blog/beslag-te-dun-4-oorzaken/"
+  },
+  {
+   "naam": "Bodem Verbrand Maar Bovenkant Rauw? Dit Is Waarom",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/blog/bodem-verbrand-bovenkant-rauw/"
+  },
+  {
+   "naam": "Boterkoek hard en droog? Zo los je het op",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-EUUW7V"
+  },
+  {
+   "naam": "Cake Rijst Ongelijk? Dit Zijn De 3 Echte Oorzaken",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/blog/cake-rijst-ongelijk-oorzaken/"
+  },
+  {
+   "naam": "Cake Te Droog? Dit Zijn De 3 Meest Gemaakte Fouten",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/blog/cake-te-droog-3-meest-gemaakte-fouten/"
+  },
+  {
+   "naam": "Deeg Plakt Aan Handen en Ondergrond: Dit Zijn De Oorzaken",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/blog/deeg-plakt-aan-handen/"
+  },
+  {
+   "naam": "Frisse Appelcake met glans",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-3Y8XDX"
+  },
+  {
+   "naam": "Glazuur Klonterig of Te Dun? Dit Zijn De 4 Oorzaken",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/blog/glazuur-klonterig-4-oorzaken/"
+  },
+  {
+   "naam": "Kerstkransjes lopen uit en het gaatje verdwijnt? Zo los je het op",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-IBBVAX"
+  },
+  {
+   "naam": "Koekjes Te Hard Na Het Afkoelen: Dit Is Waarom",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/blog/koekjes-te-hard-na-afkoelen/"
+  },
+  {
+   "naam": "Koekjes Uitgelopen? Dit Zijn De 4 Oorzaken (En Hoe Je Ze Oplost)",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/blog/koekjes-uitgelopen-oorzaak-en-oplossing/"
+  },
+  {
+   "naam": "Kruidnoten worden niet knapperig? Zo los je het op",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-XL52JU"
+  },
+  {
+   "naam": "Kruimeldeeg wordt een klont of blijft poeder? Zo los je het op",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-QP8SDV"
+  },
+  {
+   "naam": "Pepernoten ongelijk gebakken? Zo los je het op",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-Z8OHVQ"
+  },
+  {
+   "naam": "Pindakoeken lopen uit tot één grote plaat? Zo los je het op",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-GEV6NC"
+  },
+  {
+   "naam": "Pindakoeken zacht in plaats van knapperig? Zo los je het op",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-F9PZNF"
+  },
+  {
+   "naam": "Proud Disaster: De Brownie Die Ik Als Taart Verkocht",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/blog/de-brownie-die-ik-als-taart-verkocht/"
+  },
+  {
+   "naam": "Proud Disaster: Hoe Ik Per Ongeluk De Beste Taart Van Mijn Leven Bakte",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/blog/hoe-ik-per-ongeluk-de-beste-taart-bakte/"
+  },
+  {
+   "naam": "Proud Disaster: De Keer Dat Ik Bakpoeder Vergat (En Het Toch Serveerde)",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/blog/de-keer-dat-ik-bakpoeder-vergat/"
+  },
+  {
+   "naam": "Proud Disaster: Mijn Eerste Bakramp",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/blog/mijn-eerste-bakramp/"
+  },
+  {
+   "naam": "Proud Disaster: De Muffins Die Ik Weggaf Voor Ze Afgekoeld Waren",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/blog/de-muffins-die-ik-weggaf-voor-ze-afgekoeld-waren/"
+  },
+  {
+   "naam": "Proud Disaster: De Taart Die Ik Niet Durfde Te Serveren",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/blog/de-taart-die-ik-niet-durfde-te-serveren/"
+  },
+  {
+   "naam": "Proud Disaster: De Taart Die Ik Niet Mocht Aansnijden",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/blog/de-taart-die-ik-niet-mocht-aansnijden/"
+  },
+  {
+   "naam": "Proud Disaster: De Verjaardagstaart Die Ik In De Auto Opat",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/blog/de-verjaardagstaart-die-ik-in-de-auto-at/"
+  },
+  {
+   "naam": "Speculaas-boterkoek met amandelschaafsel",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-CBTAJY"
+  },
+  {
+   "naam": "Waarom Zakt Mijn Cake In? 5 Oorzaken + Oplossingen",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/blog/waarom-zakt-mijn-cake-in/"
+  }
+ ]
+}

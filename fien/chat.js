@@ -53,7 +53,7 @@ async function chatKlaar(id){const l=await chatList();const m=l.find(x=>x.id===i
    if(r.status===401)localStorage.removeItem(CHAT_TOKEN_KEY);if(!r.ok)throw Error('http '+r.status)}
   catch(e){l.push({id:id+'E',wie:'fien',tekst:'Oeps, het klaarzetten lukte nu niet. Probeer het straks nog eens.',t:new Date().toISOString(),systeem:true,fout:true});await chatSave(l);return chatPaint()}}
  m.klaargezet=true;await chatSave(l);chatKlaarLijst();
- l.push({id:id+'K',wie:'fien',tekst:m.soort==='beslissing'?'Staat klaar ✓ Jij beslist wat ermee gebeurt.':'Staat klaar ✓ Fien kan het later oppakken. Er wordt niets verstuurd.',t:new Date().toISOString(),systeem:true});await chatSave(l);
+ l.push({id:id+'K',wie:'fien',tekst:m.soort==='beslissing'?'Staat klaar ✓ Jij beslist wat ermee gebeurt.':'Staat klaar ✓ Fien pakt het op. Je ziet het terug bij Taken.',t:new Date().toISOString(),systeem:true});await chatSave(l);
  /* lokaal ook onthouden; in R2 staat het sinds de klik in chat/klaar/<id>.json */
  const b=(await get('chatKlaar'))||[];b.unshift({id,soort:m.soort,tekst:m.klaar,t:new Date().toISOString()});await put('chatKlaar',b.slice(0,50));chatPaint()}
 
@@ -101,7 +101,7 @@ VIEWS.chat=async()=>`<div class="card chat-head"><img src="img/fien-blij-160w.we
 <div id="chat-log" class="chat-log" aria-live="polite"></div>
 <div id="chat-tips" class="chat-tips">${CHAT_TIPS.map(t=>`<button class="chip" onclick="chatSend(${esc(JSON.stringify(t))})">${esc(t)}</button>`).join('')}</div>
 <div class="chat-bar"><textarea id="chat-in" rows="1" placeholder="Schrijf iets aan Fien…" aria-label="Bericht aan Fien" oninput="chatDraft=this.value;this.style.height='auto';this.style.height=Math.min(this.scrollHeight,140)+'px'" onkeydown="if(event.key==='Enter'&&!event.shiftKey){event.preventDefault();chatSend()}">${esc(chatDraft)}</textarea><button id="chat-send" class="btn" onclick="chatSend()" aria-label="Verstuur">➤</button></div>
-<p class="chat-note">Fien schrijft op wat je wilt en zet het klaar. Er wordt niets verstuurd. Prijzen en allergieën check je altijd zelf.</p>`;
+<p class="chat-note">Fien schrijft op wat je wilt. Tik op 📌 Zet klaar, dan pakt Fien het op. Prijzen en allergieën check je altijd zelf.</p>`;
 VIEWS.chat.after=()=>{chatKlaarPaint();chatPaint();chatKlaarLijst()};
 /* tab in de navigatie, direct na Start */
 if(!TABS.some(t=>t[0]==='chat'))TABS.splice(1,0,['chat','💬','Fien']);

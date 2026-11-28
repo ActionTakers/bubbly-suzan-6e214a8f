@@ -1,0 +1,37 @@
+{
+ "_uitleg": "Momentopname (alleen namen) van de Drive-map Recepten + losse receptmappen, 2026-11-28. Ververs met de Drive-zoekopdracht in tools/maak-catalogus.py (LEESMIJ).",
+ "gecheckt": "2026-11-28",
+ "namen": [
+  "Appelkruimelcake",
+  "Kruimeldeeg",
+  "Kruidnoten",
+  "Brosse pindakoeken",
+  "Speculaas-boterkoek met amandelschaafsel",
+  "Frisse Appelcake",
+  "Kokosbollen",
+  "Boterkoek",
+  "Cheesy crunch squares",
+  "Lamington",
+  "Berry yoghurt cake",
+  "Banana Bread Traybake",
+  "Kaneelkoeken",
+  "Chocolade muffins",
+  "Zandkoekjes",
+  "Oat&honey breakfast traybake",
+  "Classic vanilla cloud cake",
+  "Tulband",
+  "Appelbeignets",
+  "Yoghurt citroen cake",
+  "Kerststol",
+  "Gevuld speculaas",
+  "Soesjes",
+  "Chocolate Chip Cookies",
+  "Oma’s Cake"
+ ],
+ "zelfde_als_site": {
+  "Lamington": "Lamington Love Bites",
+  "Classic vanilla cloud cake": "Vanille Luchtcake Basis",
+  "Berry yoghurt cake": "Berry Yoghurt Traybake",
+  "Oat&honey breakfast traybake": "Havermout Honing Traybake"
+ }
+}
