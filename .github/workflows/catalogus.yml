@@ -1,0 +1,31 @@
+name: Alles wat je al hebt (elke nacht)
+# Ververst fien/catalogus.json (site + Fien-recepten/blogs + Drive) elke nacht rond 03:23 (Amsterdam, winter; 04:23 in de zomer).
+# Leest alleen; schrijft niets naar de site. Commit alleen als er echt iets veranderd is.
+# Drive: alleen als het geheim GDRIVE_SA_JSON is gezet (alleen-lezen service-account); anders blijft de Drive-momentopname staan.
+on:
+  schedule:
+    - cron: '23 2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: catalogus
+jobs:
+  ververs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Drive-namen (optioneel)
+        env:
+          GDRIVE_SA_JSON: ${{ secrets.GDRIVE_SA_JSON }}
+        run: |
+          if [ -n "$GDRIVE_SA_JSON" ]; then pip install --quiet google-auth requests; fi
+          python3 tools/drive-namen.py
+      - run: python3 tools/maak-catalogus.py
+      - name: Commit als er iets veranderd is
+        run: |
+          if git diff --quiet -- fien/catalogus.json tools/drive-recepten.json; then echo "Niets veranderd"; exit 0; fi
+          git config user.name "fien-catalogus"
+          git config user.email "fien-catalogus@users.noreply.github.com"
+          git add fien/catalogus.json tools/drive-recepten.json
+          git commit -m "Fien: Alles wat je al hebt ververst"
+          git pull --rebase origin main && git push origin HEAD:main

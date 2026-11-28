@@ -76,7 +76,7 @@ async function ovVandaag(){const rijen=[];
  return `<div class="card vandaag"><div class="vandaag-kop"><b>Vandaag</b><span>${esc(ovDag())}</span></div>
  ${rijen.length||nieuw?`<ul class="vandaag-lijst">${rijen.slice(0,max).map(r=>`<li><span class="grow">${esc(r.t)}</span><span class="ai-pill ${r.k==='vraag'?'vraag':r.k==='bezig'?'bezig':''}">${esc(r.p)}</span></li>`).join('')}
  ${nieuw?`<li><span class="grow">${nieuw===1?'1 nieuw bericht van Fien':nieuw+' nieuwe berichten van Fien'}</span></li>`:''}</ul>${meer>0?`<small>En nog ${meer}.</small>`:''}
- <p class="row" style="margin:10px 0 0"><button class="btn s xs" onclick="go('taken')">Naar je taken</button></p>`:`<p class="vandaag-leeg">Niets open. Lekker bakken! 🧁</p>`}</div>`}
+ <p class="row" style="margin:10px 0 0"><button class="btn s xs" onclick="go('taken')">Naar je taken</button></p>`:`<p class="vandaag-leeg">Niets open. Lekker bakken! 🧁</p>`}${typeof seintjeKaart==='function'?seintjeKaart():''}</div>`}
 if(VIEWS.home){const _home=VIEWS.home;VIEWS.home=async()=>(await ovVandaag())+(await _home());if(_home.after)VIEWS.home.after=_home.after}
 if(VIEWS.taken){const _tk=VIEWS.taken;VIEWS.taken=async()=>{const h=await _tk();const l=await ovChatItems();
  const nu=Date.now(),toon=l.map((x,i)=>({x,i})).filter(({x})=>x.status!=='uitgewerkt'||nu-Date.parse(x.t||0)<7*864e5);if(!toon.length)return h;

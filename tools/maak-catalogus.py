@@ -57,5 +57,14 @@ def lijst(b):
     for x in out: x['waar'].sort(key=orde.get)
     return out
 cat = {'gemaakt': datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'), 'recepten': lijst(recepten), 'blogs': lijst(blogs)}
-(ROOT / 'fien/catalogus.json').write_text(json.dumps(cat, ensure_ascii=False, indent=1) + '\n')
+uit = ROOT / 'fien/catalogus.json'
+try: oud = json.loads(uit.read_text())
+except Exception: oud = None
+if oud:
+    # Veiligheid: als de site (even) half antwoordt, niet de lijst leeghalen.
+    if len(cat['recepten']) < 0.7 * len(oud.get('recepten', [])) or len(cat['blogs']) < 0.7 * len(oud.get('blogs', [])):
+        sys.exit('Veel minder recepten/blogs dan gisteren: niets overschreven (%d/%d)' % (len(cat['recepten']), len(cat['blogs'])))
+    # Niets veranderd: datum laten staan, zodat er 's nachts geen lege commit komt.
+    if oud.get('recepten') == cat['recepten'] and oud.get('blogs') == cat['blogs']: cat['gemaakt'] = oud.get('gemaakt', cat['gemaakt'])
+uit.write_text(json.dumps(cat, ensure_ascii=False, indent=1) + '\n')
 print('recepten', len(cat['recepten']), 'blogs', len(cat['blogs']))

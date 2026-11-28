@@ -1,4 +1,4 @@
-/* v13.4: GET /pending geeft ook open chat-kaarten (chat/klaar) terug; beslissing/gevoelig = voorOwner. v13.2 PROEF: POST /chat/koppel en /chat (zie chat.js, Workers AI via env.AI). Pas live na GO. */
+/* v13.4: ochtendseintje (push.js, /push/aan|uit|stand, cron om PUSH_UUR) + GET /pending geeft ook open chat-kaarten (chat/klaar) terug; beslissing/gevoelig = voorOwner. v13.2 PROEF: POST /chat/koppel en /chat (zie chat.js, Workers AI via env.AI). Pas live na GO. */
 /* Fien relay v13 — nieuwe, losse Worker naast de bestaande. De webhook-sleutel staat alleen hier (secret), niet in de app.
    POST /foto?id=FA-…&pin=…   body = foto (image/*, max 8 MB) → R2 foto/<id>
    POST /verzoek              JSON {id,pin,idee,link,fotoLink,tijd,appVersie,test,foto:true} → één keer door naar de Fien-routine (dedupe op id)
@@ -12,6 +12,7 @@
 import {zetOpSite,siteStatus} from './sitezet.js';
 import {bewaar,lees,doorsturen,herkansing,pending,sleutelOk} from './durable.js';
 import {koppel,chat,klaarzet,lijst,zetStatus,chatOpen} from './chat.js';
+import {pushRoute,ochtend} from './push.js';
 const ORIGIN='https://actiontakers.github.io',SITE='https://bubblybakery.nl/';
 const MAX={idee:500,link:500,fotoLink:500,tijd:40,appVersie:20,receptId:40,recept:2500};const FOTO_MAX=8*1024*1024,WEEK=7*864e5;
 const hits=new Map();const DEF_ORIGIN='https://fien-relay-v13.bubblybakery.workers.dev';
@@ -26,10 +27,13 @@ async function shot(env){if(!env.BROWSER)return 'geen browser-binding';const pup
 export default{
  async scheduled(ev,env,ctx){const min=new Date(ev.scheduledTime||Date.now()).getUTCMinutes();
   if(min<30)ctx.waitUntil(shot(env).catch(()=>{}));
+  ctx.waitUntil(ochtend(env,ev.scheduledTime||Date.now()).then(r=>{if(r.gedaan)console.log('ochtendseintje',r.abonnees,r.chatOpen)}).catch(()=>{}));
   ctx.waitUntil(herkansing(env,id=>fotoUrl(env,env.RELAY_ORIGIN||DEF_ORIGIN,id)).then(l=>{if(l.length)console.log('herkansing',l.join(' '))}))},
  async fetch(req,env){const u=new URL(req.url),o=req.headers.get('Origin')||'';
   if(u.pathname==='/chat/klaar/status'){const H={'Content-Type':'application/json','Cache-Control':'no-store'},R=(s,b)=>new Response(JSON.stringify(b),{status:s,headers:H});
    if(req.method!=='POST')return R(405,{ok:false,e:'method'});if(!await sleutelOk(req,env))return R(401,{ok:false,e:'sleutel'});return zetStatus(req,env,R)}
+  if(u.pathname==='/push/proef'){const H={'Content-Type':'application/json','Cache-Control':'no-store'};if(!await sleutelOk(req,env))return new Response('{"ok":false,"e":"sleutel"}',{status:401,headers:H});
+   /* alleen droog: laat zien wat er vanochtend zou gaan, verstuurt niets */return new Response(JSON.stringify(await ochtend(env,Date.now(),{droog:true,forceer:true})),{headers:H})}
   if(u.pathname==='/pending'||u.pathname==='/pending/klaar'){const H={'Content-Type':'application/json','Cache-Control':'no-store'};
    if(!await sleutelOk(req,env))return new Response('{"ok":false,"e":"sleutel"}',{status:401,headers:H});
    if(u.pathname==='/pending'&&req.method==='GET'){const alle=u.searchParams.get('alle')==='1';const l=await pending(env,id=>fotoUrl(env,u.origin,id),alle);
@@ -56,6 +60,7 @@ export default{
   if(!okO)return new Response('origin',{status:403});
   if(req.method==='OPTIONS')return new Response(null,{status:204,headers:cors});if(req.method!=='POST')return J(405,{ok:false,e:'method'});
   const ip=req.headers.get('CF-Connecting-IP')||'x',now=Date.now(),h=(hits.get(ip)||[]).filter(t=>now-t<600000);if(h.length>=30)return J(429,{ok:false,e:'rate'});h.push(now);hits.set(ip,h);
+  if(u.pathname==='/push/aan'||u.pathname==='/push/uit'||u.pathname==='/push/stand')return pushRoute(u.pathname,req,env,J);
   if(u.pathname==='/chat/koppel')return koppel(req,env,J);
   if(u.pathname==='/chat')return chat(req,env,J);
   if(u.pathname==='/chat/klaar')return klaarzet(req,env,J);

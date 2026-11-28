@@ -17,7 +17,7 @@ binding = "AI"
 binding = "BROWSER"
 
 [triggers]
-crons = ["7,37 * * * *"]  # :07 screenshot + herkansing, :37 alleen herkansing
+crons = ["7,37 * * * *"]  # :07 screenshot + herkansing, :37 alleen herkansing; ochtendseintje gaat mee in de run van 08:07 (Europe/Amsterdam, PUSH_UUR)
 
-# Secrets (wrangler secret put …): FIEN_WEBHOOK_URL, FIEN_WEBHOOK_KEY, PIN, FOTO_SECRET, FIEN_PENDING_KEY (GET /pending)
+# Secrets (wrangler secret put …): FIEN_WEBHOOK_URL, FIEN_WEBHOOK_KEY, PIN, FOTO_SECRET, FIEN_PENDING_KEY (GET /pending), VAPID_PRIVATE_JWK (ochtendseintje)
 # Optioneel var EXTRA_ORIGINS (komma-gescheiden) voor een preview-origin.
