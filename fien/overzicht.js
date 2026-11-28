@@ -32,20 +32,23 @@ VIEWS.alles=async()=>{const c=await ovCatalogus();const R=c.recepten||[],B=c.blo
 if(typeof MEER!=='undefined'&&!MEER.includes('alles'))MEER.push('alles');
 if(VIEWS.meer){const _meer=VIEWS.meer;VIEWS.meer=async()=>(await _meer()).replace('<a class="meer-link" href="#" onclick="go(\'bak\')',
  `<a class="meer-link" href="#" onclick="go('alles');return false"><b aria-hidden="true">📚</b><div class="grow"><strong>Alles wat je al hebt</strong><br><small>Al je recepten en blogs</small></div><span class="chev" aria-hidden="true">›</span></a>\n<a class="meer-link" href="#" onclick="go('bak')`)}
-if(VIEWS.rec){const _rec=VIEWS.rec;VIEWS.rec=async()=>(await _rec()).replace('onclick="aiAsk()">Vraag Fien</button>','onclick="aiAsk()">Vraag Fien</button><button type="button" class="btn ghost xs ov-link" onclick="go(\'alles\')">📚 Bekijk wat je al hebt</button>');VIEWS.rec.after=_rec.after}
+if(VIEWS.rec){const _rec=VIEWS.rec;VIEWS.rec=async()=>(await _rec()).replace('onclick="aiAsk()">Vraag Fien</button>','onclick="aiAsk()">Vraag Fien</button><button type="button" class="btn ghost xs ov-link" onclick="go(\'alles\')">📚 Bekijk wat je al hebt</button>');VIEWS.rec.after=function(){try{ovDubHerstel();setTimeout(ovDubHerstel,0);setTimeout(ovDubHerstel,400)}catch(e){}if(_rec.after)return _rec.after.apply(this,arguments)}}
+/* Recepten wordt op de achtergrond soms opnieuw getekend (sitestatus/polling): dan de 'je hebt al'-melding terugzetten zolang de vraag hetzelfde is */
+let ovDubOpen=null;
+function ovDubHerstel(){const o=ovDubOpen;if(!o||Date.now()-o.t>6e5)return;const el=$('#ai-idee');if(el&&(el.value||'').trim()===o.idee&&!$('#ai-dubbel'))ovDubToon(o.r,o.idee)}
 
 /* ---------- 2. "Heb je al" bij een nieuwe receptvraag ---------- */
 let ovDubOk=false;
 if(typeof aiAsk==='function'){const _ask=aiAsk;aiAsk=async function(){
  const el=$('#ai-idee');const idee=(el&&el.value||'').trim();
  if(!ovDubOk&&idee){const r=ovZoek(idee,await ovCatalogus());if(r){ovDubToon(r,idee);return}}
- ovDubOk=false;$('#ai-dubbel')?.remove();return _ask()}}
+ ovDubOk=false;ovDubOpen=null;$('#ai-dubbel')?.remove();return _ask()}}
 function ovDubToon(r,idee){let box=$('#ai-dubbel');if(!box){box=document.createElement('div');box.id='ai-dubbel';box.className='ai-dubbel';box.setAttribute('role','status');($('#ai-hint')||$('#ai-idee')).after(box)}
- window._ovDub=r;const kan=r.site||r.app;
+ window._ovDub=r;ovDubOpen={r,idee,t:Date.now()};const kan=r.site||r.app;
  box.innerHTML=`<p><b>Je hebt al een recept voor ${esc(r.naam)}</b> (${esc(ovWaar(r))}).<br>Zal Fien er iets anders van maken?</p>
  <div class="ai-dubbel-acts"><button type="button" class="btn xs" onclick="ovDubKies('variatie')">Ja, een variatie</button><button type="button" class="btn s xs" onclick="ovDubKies('nieuw')">Nee, toch zo</button>${kan?`<button type="button" class="btn ghost xs" onclick="ovOpen(window._ovDub)">Bekijk mijn recept</button>`:''}</div>`}
 function ovDubKies(k){const el=$('#ai-idee');const r=window._ovDub;if(k==='variatie'&&el&&r&&!/variatie/i.test(el.value))el.value=el.value.trim()+` (graag een variatie: ik heb al ${r.naam})`;
- if(typeof aiReadDraft==='function')aiReadDraft();ovDubOk=true;$('#ai-dubbel')?.remove();aiAsk()}
+ if(typeof aiReadDraft==='function')aiReadDraft();ovDubOk=true;ovDubOpen=null;$('#ai-dubbel')?.remove();aiAsk()}
 /* in de chat: na een receptwens een zacht berichtje als ze het al heeft */
 if(typeof chatSend==='function'){const _cs=chatSend;chatSend=async function(txt){const tekst=String(txt??$('#chat-in')?.value??'').trim();await _cs(txt);
  try{const l=await chatList();const m=l[l.length-1];if(!m||m.wie!=='fien'||m.fout||m.systeem)return;
