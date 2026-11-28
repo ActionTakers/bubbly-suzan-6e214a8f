@@ -3,7 +3,7 @@
 /* v13: alles gaat via de Fien-relay (Cloudflare Worker). De webhook-sleutel staat alleen in de Worker, niet hier. */
 const RELAY=(localStorage.getItem('fienRelay')||document.querySelector('meta[name="fien-relay"]')?.content||'').replace(/\/$/,'');
 const RESULTS=(localStorage.getItem('fienResults')||'').replace(/\/$/,'');const SITE='https://bubblybakery.nl/';
-const APPV='fien-v15-18';const PIN='0709';
+const APPV='fien-v15-19';const PIN='0709';
 const AIK='aiReq';const aiList=async()=>(await get(AIK))||[];const aiSave=l=>put(AIK,l);
 let aiQ=Promise.resolve();const aiTurn=fn=>{const n=aiQ.then(fn,fn);aiQ=n.then(()=>{},()=>{});return n};
 const VERBODEN=/prij|price|kost|allerg|glutenvrij|notenvrij|lactosevrij|veilig voor/i;
@@ -226,7 +226,11 @@ function blogFrom(j){if(typeof j=='string')j=JSON.parse(j);const b=j.blog&&typeo
  return {titel:String(b.titel||b.title||''),tekst}}
 function safeHttp(u){try{const x=new URL(String(u||''));if(x.protocol==='https:'||x.protocol==='http:')return x.href}catch(e){}return ''}
 function lijstItemFrom(it){if(!it||typeof it!=='object')return null;const naam=String(it.naam||it.titel||'').trim().slice(0,80);if(!naam)return null;
- return {naam,buurt:String(it.buurt||'').trim().slice(0,120),waarom:String(it.waarom||it.tekst||'').trim().slice(0,1200),maps:safeHttp(it.maps||it.link||'')}}
+ const l=safeHttp(it.link||''),site=eigenSite(l);
+ return {naam,buurt:String(it.buurt||'').trim().slice(0,120),waarom:String(it.waarom||it.tekst||'').trim().slice(0,1200),maps:it.maps?safeHttp(it.maps):(site?'':l),site}}
+/* links naar haar eigen site (bubblybakery.nl) krijgen een gewone knop i.p.v. 'Zoek op de kaart' */
+function eigenSite(u){try{const x=new URL(u);return x.protocol==='https:'&&/^(www\.)?bubblybakery\.nl$/.test(x.hostname)?x.href:''}catch(e){return ''}}
+function siteKnop(u){try{const p=new URL(u).pathname;return p.startsWith('/blog/')?'Open het blog':p.startsWith('/recepten/')?'Open het recept':'Bekijk op je site'}catch(e){return 'Bekijk op je site'}}
 function lijstFrom(j){const raw=(j&&Array.isArray(j.lijst))?j.lijst:[];
  return raw.map(blok=>{if(!blok||typeof blok!=='object')return null;const kop=String(blok.kop||blok.titel||'').trim().slice(0,80);
   const items=(Array.isArray(blok.items)?blok.items:[]).map(lijstItemFrom).filter(Boolean);if(!kop&&!items.length)return null;
@@ -237,7 +241,7 @@ function berichtPack(j){if(typeof j=='string')j=JSON.parse(j);const lijst=lijstF
 function berichtFrom(j){return berichtPack(j).bericht}
 function berichtSame(q,b){const pick=x=>JSON.stringify({bericht:x.bericht||'',titel:x.titel||'',tip:x.tip||'',lijst:x.lijst||[],recept:x.recept||''});return pick(q)===pick(b)}
 function berichtHeeftLijst(q){return !!(q&&Array.isArray(q.lijst)&&q.lijst.length)}
-function lijstHtml(lijst){return `<div class="ai-lijst">${(lijst||[]).map(blok=>`<section class="ai-lijst-blok">${blok.kop?`<h4>${esc(blok.kop)}</h4>`:''}${blok.inleiding?`<p class="ai-lijst-in">${esc(blok.inleiding)}</p>`:''}${(blok.items||[]).map(it=>`<article class="ai-plek"><b>${esc(it.naam)}</b>${it.buurt?`<span class="ai-plek-buurt">${esc(it.buurt)}</span>`:''}${it.waarom?`<p style="white-space:pre-wrap">${esc(it.waarom)}</p>`:''}${it.maps?`<a href="${esc(it.maps)}" target="_blank" rel="noopener noreferrer">Zoek op de kaart</a>`:''}</article>`).join('')}</section>`).join('')}</div>`}
+function lijstHtml(lijst){return `<div class="ai-lijst">${(lijst||[]).map(blok=>`<section class="ai-lijst-blok">${blok.kop?`<h4>${esc(blok.kop)}</h4>`:''}${blok.inleiding?`<p class="ai-lijst-in">${esc(blok.inleiding)}</p>`:''}${(blok.items||[]).map(it=>`<article class="ai-plek"><b>${esc(it.naam)}</b>${it.buurt?`<span class="ai-plek-buurt">${esc(it.buurt)}</span>`:''}${it.waarom?`<p style="white-space:pre-wrap">${esc(it.waarom)}</p>`:''}${it.site?`<a class="btn s xs" href="${esc(it.site)}" target="_blank" rel="noopener noreferrer">${siteKnop(it.site)}</a>`:''}${it.maps?`<a href="${esc(it.maps)}" target="_blank" rel="noopener noreferrer">Zoek op de kaart</a>`:''}</article>`).join('')}</section>`).join('')}</div>`}
 function berichtCard(q){const k=aiKind(q);const when=aiWhen(q.t);const idOk=/^[A-Za-z0-9_-]+$/.test(q.id);
  if(k!=='klaar'){const x={...q,titel:q.titel||q.idee};return `<article class="ai-card ${k}" data-ai="${esc(q.id)}" ${aiWaiting(k)?'aria-busy="true"':''}><div class="ai-top"><div class="grow"><h3 class="ai-title">${esc(q.titel||q.idee||'Je bericht')}</h3><small class="ai-meta">${esc(when)}</small></div><span class="ai-pill ${k}">${AI_PILL[k]}</span></div><p class="ai-msg">${esc(aiBusy(q))}</p>${k==='opgepakt'?'<div class="ai-bar" aria-hidden="true"><i></i></div>':''}${aiActs(x)}</article>`}
  const lijst=berichtHeeftLijst(q);const pill=lijst?'Klaar ✓':'✅ Ontvangen';

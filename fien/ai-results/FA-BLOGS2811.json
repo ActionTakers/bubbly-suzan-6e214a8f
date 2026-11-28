@@ -7,15 +7,17 @@
  "lijst": [
   {
    "kop": "Je nieuwe blogs",
-   "inleiding": "Je vindt ze op bubblybakery.nl, onder Blog.",
+   "inleiding": "Tik op een blog om hem te lezen.",
    "items": [
     {
      "naam": "Kruidnoten worden niet knapperig? Zo los je het op",
-     "waarom": "Drie oplossingen voor zachte kruidnoten, plus de oven-reddingstruc."
+     "waarom": "Drie oplossingen voor zachte kruidnoten, plus de oven-reddingstruc.",
+     "link": "https://bubblybakery.nl/blog/kruidnoten-worden-niet-knapperig/"
     },
     {
      "naam": "Cake verbrand? Zo red je hem nog",
-     "waarom": "Zo maak je van een te donkere cake toch nog iets moois."
+     "waarom": "Zo maak je van een te donkere cake toch nog iets moois.",
+     "link": "https://bubblybakery.nl/blog/cake-verbrand-zo-red-je-hem-nog/"
     }
    ]
   }

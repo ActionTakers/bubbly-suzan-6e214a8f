@@ -1,0 +1,20 @@
+// Links naar bubblybakery.nl in een lijstbericht: gewone knop; echte plekken houden 'Zoek op de kaart'.
+import assert from 'node:assert/strict';import fs from 'node:fs';
+const src=fs.readFileSync(new URL('../fienai.js',import.meta.url),'utf8');
+const pak=n=>{const i=src.indexOf('function '+n+'(');assert.ok(i>=0,n);let d=0,j=src.indexOf('{',i);for(let k=j;k<src.length;k++){if(src[k]==='{')d++;else if(src[k]==='}'){d--;if(!d)return src.slice(i,k+1)}}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const f=new Function('esc',['safeHttp','eigenSite','siteKnop','lijstItemFrom','lijstHtml'].map(pak).join('\n')+';return {lijstItemFrom,lijstHtml,eigenSite}')(esc);
+const blog=f.lijstItemFrom({naam:'Kruidnoten',link:'https://bubblybakery.nl/blog/kruidnoten-worden-niet-knapperig/'});
+assert.equal(blog.maps,'');assert.equal(blog.site,'https://bubblybakery.nl/blog/kruidnoten-worden-niet-knapperig/');
+const rec=f.lijstItemFrom({naam:'Boterkoek',link:'https://www.bubblybakery.nl/recepten/boterkoek/'});
+const plek=f.lijstItemFrom({naam:'Bakker X',buurt:'Utrecht',maps:'https://maps.google.com/?q=Bakker+X'});
+const plekLink=f.lijstItemFrom({naam:'Bakker Y',link:'https://maps.google.com/?q=Bakker+Y'});
+const nep=f.lijstItemFrom({naam:'Nep',link:'https://bubblybakery.nl.evil.com/blog/x'});
+const http=f.lijstItemFrom({naam:'Http',link:'http://bubblybakery.nl/blog/x'});
+assert.equal(plek.site,'');assert.ok(plek.maps);assert.equal(plekLink.site,'');assert.ok(plekLink.maps);
+assert.equal(nep.site,'');assert.ok(nep.maps);assert.equal(http.site,'');
+const h=f.lijstHtml([{kop:'x',items:[blog,rec,plek,plekLink]}]);
+assert.equal((h.match(/Open het blog/g)||[]).length,1);assert.equal((h.match(/Open het recept/g)||[]).length,1);
+assert.equal((h.match(/Zoek op de kaart/g)||[]).length,2);
+assert.ok(!/javascript:/i.test(f.lijstHtml([{items:[f.lijstItemFrom({naam:'z',link:'javascript:alert(1)'})].filter(Boolean)}])));
+console.log('lijst-site-test ok');
