@@ -1,0 +1,25 @@
+{
+ "type": "bericht",
+ "verzoek": "FA-BLOGS2811",
+ "status": "klaar",
+ "titel": "Je blogs staan op je site",
+ "bericht": "Je blogs over kruidnoten en verbrande cake staan nu op je site, ze waren al goedgekeurd. 🍰",
+ "lijst": [
+  {
+   "kop": "Je nieuwe blogs",
+   "inleiding": "Tik erop om ze te bekijken.",
+   "items": [
+    {
+     "naam": "Kruidnoten worden niet knapperig? Zo los je het op",
+     "waarom": "Drie oplossingen voor zachte kruidnoten, plus de oven-reddingstruc.",
+     "link": "https://bubblybakery.nl/blog/kruidnoten-worden-niet-knapperig/"
+    },
+    {
+     "naam": "Cake verbrand? Zo red je hem nog",
+     "waarom": "Zo maak je van een te donkere cake toch nog iets moois.",
+     "link": "https://bubblybakery.nl/blog/cake-verbrand-zo-red-je-hem-nog/"
+    }
+   ]
+  }
+ ]
+}
