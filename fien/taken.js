@@ -7,11 +7,13 @@ function takenOpenRecept(){if(typeof aiOpenBericht==='function')aiOpenBericht('F
 function takenOpenKaart(){if(typeof aiOpenBericht==='function')aiOpenBericht('FA-KAARTCC')}
 function takenOpenBlog(){if(typeof aiOpenBericht==='function')aiOpenBericht('FA-Z8OHVQ')}
 function takenOpenLivePepernoten(){window.open('https://bubblybakery.nl/recepten/pepernoten/','_blank','noopener')}
+function takenOpenLiveKaart(){window.open('https://storage.googleapis.com/bubbly-bakery.appspot.com/receptkaarten/chocolate-chip-cookies.pdf','_blank','noopener')}
+function takenOpenLiveBlog(){window.open('https://bubblybakery.nl/blog/pepernoten-ongelijk-gebakken/','_blank','noopener')}
 
 const TAKEN_VAST=[
   {id:'pepernoten-online',titel:'Pepernoten op de site',tekst:'Je pepernoten staan nu op de site. Kijk gerust of alles klopt.',status:'klaar',knop:'Open de pagina',go:takenOpenLivePepernoten},
-  {id:'kaartstijl',titel:'Nieuwe stijl voor je receptkaarten',tekst:'Hier is een voorbeeld: je Chocolate Chip Cookies, in een nieuwe stijl. Vind je deze mooi?',status:'wacht',knop:'Bekijk de kaart',go:takenOpenKaart},
-  {id:'pepernoten-blog',titel:'Je blog over pepernoten',tekst:'Fien heeft een blog klaargezet over pepernoten die ongelijk bakken. Kijk of de toon klopt. Hij staat nog niet op de site.',status:'wacht',knop:'Bekijk het blog',go:takenOpenBlog}
+  {id:'kaartstijl',titel:'Nieuwe stijl voor je receptkaarten',tekst:'Je receptkaarten op de site hebben nu de nieuwe stijl. Dank je voor je akkoord!',status:'klaar',knop:'Bekijk een kaart',go:takenOpenLiveKaart},
+  {id:'pepernoten-blog',titel:'Je blog over pepernoten',tekst:'Je blog over pepernoten die ongelijk bakken staat nu op de site. Dank je voor je akkoord!',status:'klaar',knop:'Open het blog',go:takenOpenLiveBlog}
 ];
 
 const ST_LABEL={wacht:'Wacht op jouw akkoord',bezig:'Fien is bezig',klaar:'Klaar'};
@@ -45,6 +47,7 @@ function takenAkkoordVraag(taak,ant){
   };
 }
 function takenToon(t,ant){
+  if(t&&t.status==='klaar')return{st:'klaar',label:ST_LABEL.klaar,open:false,klaarLijst:true};
   if(!ant)return{st:t.status||'wacht',label:ST_LABEL[t.status]||ST_LABEL.wacht,open:(t.status||'wacht')!=='klaar',klaarLijst:(t.status||'')==='klaar'};
   if(ant.verzonden===false)return{st:'wacht',label:'Fien krijgt het zo',open:true,klaarLijst:false,opnieuw:true};
   if(ant.antwoord==='ja')return{st:'klaar',label:'Doorgegeven aan Fien',open:false,klaarLijst:true};
@@ -85,8 +88,23 @@ function takenKlaarStukken(vast,ant,list,seen,weg){
   return{open,klaarT,nieuw,gelezen,klaarN:klaarT.length+gelezen.length};
 }
 
+/* Akkoord dat Fien al ontvangen heeft (taken-status.json op de server). Zo komt een taak niet terug als
+   de telefoon zijn eigen geheugen kwijt is (bv. app op het beginscherm naast Safari: die delen niets). */
+let TAKEN_SRV=null,TAKEN_SRV_T=0;
+function takenSrvNorm(j){const o={};if(!j||typeof j!=='object'||Array.isArray(j))return o;
+  for(const [k,v] of Object.entries(j)){if(!/^[a-z0-9-]{2,40}$/.test(k)||!v||typeof v!=='object')continue;if(v.antwoord!=='ja'&&v.antwoord!=='anders')continue;
+    o[k]={antwoord:v.antwoord,notitie:'',id:TAKEN_ID.test(v.id||'')?v.id:'',t:String(v.t||''),verzonden:true,bron:'fien'}}
+  return o}
+async function takenServer(){
+  if(TAKEN_SRV&&Date.now()-TAKEN_SRV_T<300000)return TAKEN_SRV;
+  try{const r=await fetch('taken-status.json',{cache:'no-store'});TAKEN_SRV=takenSrvNorm(r.ok?await r.json():null)}catch(e){TAKEN_SRV=TAKEN_SRV||{}}
+  TAKEN_SRV_T=Date.now();return TAKEN_SRV}
 async function takenLoad(){
-  try{const v=typeof get==='function'?await get(TAKEN_AKKOORD_KEY):null;return (v&&typeof v==='object'&&!Array.isArray(v))?v:{}}catch(e){return{}}
+  let v={};
+  try{const l=typeof get==='function'?await get(TAKEN_AKKOORD_KEY):null;if(l&&typeof l==='object'&&!Array.isArray(l))v=l}catch(e){}
+  const srv=await takenServer();
+  for(const id of Object.keys(srv)){const loc=v[id];if(!loc||loc.verzonden===false)v[id]=Object.assign({},srv[id])}
+  return v;
 }
 async function takenSave(id,row){
   const all=await takenLoad();all[id]=row;if(typeof put==='function')await put(TAKEN_AKKOORD_KEY,all);return row;
@@ -304,5 +322,5 @@ if(typeof VIEWS==='object'){
 }
 
 if(typeof module!=='undefined'&&module.exports){
-  module.exports={takenAkkoordIdee,takenAkkoordVraag,takenToon,takenNieuweId,TAKEN_VAST,takenIsWeg,takenWegZet,takenWegNorm,takenWegLeeg,takenKlaarStukken};
+  module.exports={takenAkkoordIdee,takenAkkoordVraag,takenToon,takenNieuweId,TAKEN_VAST,takenIsWeg,takenWegZet,takenWegNorm,takenWegLeeg,takenKlaarStukken,takenSrvNorm,takenLoad};
 }

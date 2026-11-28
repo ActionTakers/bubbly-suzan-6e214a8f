@@ -26,20 +26,20 @@ ok('geen Owner/GO/Gabriël',()=>!/Owner|Gabriël|GO:|Prepared/.test(ja+anders));
 const kaart=TAKEN_VAST.find(t=>t.id==='kaartstijl');
 const blog=TAKEN_VAST.find(t=>t.id==='pepernoten-blog');
 ok('kaarttekst zonder berichtje-route',()=>kaart&&!/Stuur Fien een berichtje/i.test(kaart.tekst));
-ok('twee open akkoordtaken',()=>TAKEN_VAST.filter(t=>t.status==='wacht').length===2);
+ok('kaartstijl en pepernoten-blog staan nu op klaar (live)',()=>TAKEN_VAST.filter(t=>t.status==='wacht').length===0&&kaart.status==='klaar'&&blog.status==='klaar');
 
 const q=takenAkkoordVraag(kaart,{id:'FA-TESTAK1',antwoord:'ja',notitie:'',t:'2026-11-27T22:00:00.000Z',test:true,droog:true});
 ok('verzoek-id en receptId',()=>q.id==='FA-TESTAK1'&&q.receptId==='kaartstijl');
 ok('test+droog voor proef',()=>q.test===true&&q.droog===true);
 ok('geen pin in vraag-object',()=>!('pin' in q));
 
-const open=takenToon(kaart,null);
+const open=takenToon({...kaart,status:'wacht'},null);
 ok('open wacht op akkoord',()=>open.open&&open.label==='Wacht op jouw akkoord'&&!open.klaarLijst);
-const naJa=takenToon(kaart,{antwoord:'ja',verzonden:true});
+const naJa=takenToon({...kaart,status:'wacht'},{antwoord:'ja',verzonden:true});
 ok('na ja: doorgegeven + klaar',()=>!naJa.open&&naJa.klaarLijst&&naJa.label==='Doorgegeven aan Fien'&&naJa.st==='klaar');
-const naNee=takenToon(blog,{antwoord:'anders',verzonden:true});
+const naNee=takenToon({...blog,status:'wacht'},{antwoord:'anders',verzonden:true});
 ok('na anders: Fien past het aan + klaar',()=>!naNee.open&&naNee.klaarLijst&&naNee.label==='Fien past het aan');
-const wacht=takenToon(kaart,{antwoord:'ja',verzonden:false});
+const wacht=takenToon({...kaart,status:'wacht'},{antwoord:'ja',verzonden:false});
 ok('offline: blijft open, opnieuw',()=>wacht.open&&wacht.opnieuw&&wacht.label==='Fien krijgt het zo');
 const live=takenToon(TAKEN_VAST[0],null);
 ok('pepernoten blijft klaar',()=>live.klaarLijst&&!live.open);
