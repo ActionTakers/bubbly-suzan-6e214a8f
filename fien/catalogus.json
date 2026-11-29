@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-11-28T16:41:47Z",
+ "gemaakt": "2026-11-29T10:42:33Z",
  "recepten": [
   {
    "naam": "Aardbeienslagroom",
@@ -537,6 +537,13 @@
    "site": "https://bubblybakery.nl/blog/cake-te-droog-3-meest-gemaakte-fouten/"
   },
   {
+   "naam": "Cake verbrand? Zo red je hem nog",
+   "waar": [
+    "site"
+   ],
+   "site": "https://bubblybakery.nl/blog/cake-verbrand-zo-red-je-hem-nog/"
+  },
+  {
    "naam": "Deeg Plakt Aan Handen en Ondergrond: Dit Zijn De Oorzaken",
    "waar": [
     "site"
@@ -581,8 +588,10 @@
   {
    "naam": "Kruidnoten worden niet knapperig? Zo los je het op",
    "waar": [
+    "site",
     "app"
    ],
+   "site": "https://bubblybakery.nl/blog/kruidnoten-worden-niet-knapperig/",
    "app": "FA-XL52JU"
   },
   {
@@ -595,8 +604,10 @@
   {
    "naam": "Pepernoten ongelijk gebakken? Zo los je het op",
    "waar": [
+    "site",
     "app"
    ],
+   "site": "https://bubblybakery.nl/blog/pepernoten-ongelijk-gebakken/",
    "app": "FA-Z8OHVQ"
   },
   {
