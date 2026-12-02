@@ -1,0 +1,213 @@
+{
+  "fienrecept": 1,
+  "_uitleg": "Fien AI uitwerking FA-6E5K8S Speculaasbrokken. Vraag: een recept voor speculaasbrokken. Nieuw recept (staat nog niet in Alles wat je al hebt; wel verwant aan Gevuld speculaas en Speculaas-boterkoek). Bubbly 3×3: speculaasdeeg als dikke plaat gebakken en in brokken gebroken, met amandelen. Geen prijzen, geen allergie-claims.",
+  "verzoek": "FA-6E5K8S",
+  "titel": "Speculaasbrokken",
+  "ondertitel": "Knapperige, dikke brokken vol speculaaskruiden en amandel — voor 1 bakplaat (± 20 brokken), in ca. 1 uur",
+  "tags": [
+    "speculaas",
+    "speculaasbrokken",
+    "sinterklaas",
+    "speculaaskruiden",
+    "koekjes",
+    "december",
+    "amandelen"
+  ],
+  "ingredienten": [
+    "Deeg: 250 g bloem",
+    "Deeg: 150 g donkerbruine basterdsuiker",
+    "Deeg: 150 g koude roomboter, in blokjes",
+    "Deeg: 15 g speculaaskruiden (ca. 2 el)",
+    "Deeg: 1 tl bakpoeder",
+    "Deeg: 1 snufje zout",
+    "Deeg: 2–3 el melk",
+    "Topping: 50 g amandelschaafsel of grof gehakte amandelen",
+    "Topping: 1 el melk om te bestrijken"
+  ],
+  "benodigdheden": [
+    "Mengkom",
+    "Weegschaal + maatlepels",
+    "Bakplaat + bakpapier",
+    "Deegroller",
+    "Keukenfolie",
+    "Rooster om af te koelen"
+  ],
+  "fases": [
+    {
+      "naam": "MENGEN & KNEDEN",
+      "doel": "een stevig, kruidig deeg dat goed bij elkaar blijft.",
+      "stappen": [
+        {
+          "werkwoord": "Meng",
+          "beschrijving": "Doe de bloem, basterdsuiker, speculaaskruiden, het bakpoeder en het zout in een kom. Meng alles goed en wrijf suikerklontjes fijn.",
+          "type": "Bubbly Tip",
+          "tip": "Donkerbruine basterdsuiker geeft die typische diepe speculaassmaak. Lichte suiker mag ook, maar dan worden je brokken bleker."
+        },
+        {
+          "werkwoord": "Wrijf",
+          "beschrijving": "Voeg de koude boterblokjes toe en wrijf ze met je vingertoppen door het meel tot het op grof zand lijkt.",
+          "type": "Chaos Alert",
+          "tip": "Warme handen smelten de boter. Werk vlot, of gebruik een keukenmachine met korte pulsen."
+        },
+        {
+          "werkwoord": "Kneed",
+          "beschrijving": "Voeg de melk lepel voor lepel toe en kneed kort tot een stevig deeg. Wikkel het in folie en laat het minstens 1 uur rusten in de koelkast.",
+          "type": "Bubbly Tip",
+          "tip": "Een nachtje rusten mag ook. Dan trekken de kruiden nog beter in het deeg."
+        }
+      ]
+    },
+    {
+      "naam": "ROLLEN & BESTROOIEN",
+      "doel": "één egale, dikke deegplaat met een knapperig amandeldekje.",
+      "stappen": [
+        {
+          "werkwoord": "Verwarm",
+          "beschrijving": "Verwarm de oven voor op 175 °C (hetelucht 160 °C). Bekleed een bakplaat met bakpapier.",
+          "type": "Bubbly Tip",
+          "tip": "Leg het deeg vast klaar op het bakpapier. Dan hoef je de dikke plaat niet meer te verplaatsen."
+        },
+        {
+          "werkwoord": "Rol",
+          "beschrijving": "Rol het deeg op het bakpapier uit tot een plaat van ongeveer 1 cm dik. Duw de randen recht met je handen.",
+          "type": "Chaos Alert",
+          "tip": "Dunne randen verbranden eerder. Houd de plaat overal even dik, ook aan de zijkanten."
+        },
+        {
+          "werkwoord": "Bestrooi",
+          "beschrijving": "Bestrijk de plaat met een beetje melk en strooi de amandelen erover. Druk ze licht aan.",
+          "type": "Bubbly Tip",
+          "tip": "Druk de amandelen echt even aan. Anders rollen ze er na het bakken vanaf."
+        }
+      ]
+    },
+    {
+      "naam": "BAKKEN & BREKEN",
+      "doel": "goudbruine, knapperige brokken met een stoer, ongelijk randje.",
+      "stappen": [
+        {
+          "werkwoord": "Bak",
+          "beschrijving": "Bak de plaat 25–30 minuten in het midden van de oven, tot hij goudbruin en aan de randen stevig is.",
+          "type": "Bubbly Tip",
+          "tip": "Ovens verschillen. Kijk na 20 minuten al even, de amandelen mogen goudbruin worden, niet donker."
+        },
+        {
+          "werkwoord": "Koel",
+          "beschrijving": "Laat de plaat helemaal afkoelen op de bakplaat. Pas dan wordt hij lekker knapperig.",
+          "type": "Chaos Alert",
+          "tip": "Warm voelt hij nog zacht aan. Niet langer bakken! Het knapperen komt vanzelf tijdens het afkoelen."
+        },
+        {
+          "werkwoord": "Breek",
+          "beschrijving": "Breek de afgekoelde plaat met je handen in grove, ongelijke brokken.",
+          "type": "Bubbly Tip",
+          "tip": "Ongelijk is juist de bedoeling. Elke brok is uniek, dat maakt ze zo gezellig op een schaal."
+        }
+      ]
+    }
+  ],
+  "bewaren": "Helemaal afgekoeld in een goed afgesloten trommel: zo blijven ze ongeveer 2 weken knapperig. Zacht geworden? Een paar minuten in een oven van 150 °C maakt ze weer krokant.",
+  "variaties": [
+    "Chocolade: dip de onderkant van de brokken in gesmolten pure chocolade",
+    "Hazelnoot: gebruik gehakte hazelnoten in plaats van amandelen",
+    "Extra kruidig: voeg een snufje zwarte peper of gemberpoeder toe",
+    "Sinaasappel: rasp een beetje sinaasappelschil door het deeg",
+    "Puur: laat de noten weg voor een glad speculaasbrokje"
+  ],
+  "bekentenis": "Wist je dat speculaas vroeger in houten vormen werd gedrukt, met molens, schepen en Sinterklaas erop? Speculaasbrokken zijn eigenlijk de luie, eerlijke broer: geen vorm, gewoon een plaat en breken maar. Mijn eerste plaat was trouwens zo dun uitgerold dat de randen bijna zwart werden. Proud Disaster™: ik brak het midden in brokken, en die waren perfect.",
+  "mantra": "Koude boter, dikke plaat, geduld bij het afkoelen. Breken mag, sterker nog: moet.",
+  "bron": [
+    "BRON: klassieke Nederlandse speculaasbasis (bloem, donkerbruine basterdsuiker, roomboter, speculaaskruiden), als plaat gebakken en gebroken",
+    "FA-6E5K8S (fien-v15-19) — hoeveelheden en tijden zijn richting; ovens verschillen."
+  ],
+  "pakket": {
+    "pakketVersie": 1,
+    "status": "concept",
+    "post": {
+      "eersteZin": "Geen vormpjes, geen gedoe. Gewoon een plaat speculaas en breken maar! 🍪",
+      "caption": "Geen vormpjes, geen gedoe. Gewoon een plaat speculaas en breken maar! 🍪\n\nBloem, donkerbruine basterdsuiker, koude boter en flink wat speculaaskruiden.\n\nUitrollen, amandelen erop, de oven in.\n\nEerlijk is eerlijk: mijn eerste plaat was veel te dun. De randen werden bijna zwart. Proud Disaster™. 💛\n\nHet midden was gelukkig perfect. Brokken zijn toch nooit netjes.\n\nKoude boter, dikke plaat, geduld bij het afkoelen.\n\nEn jij: met amandelen, of liever puur? Vertel het me hieronder! 👇\n\nWil je het recept? Zet 'RECEPT' in de reacties. 💌",
+      "fotoIdee": "Carrousel: 1) een schaal vol ongelijke speculaasbrokken op een mooie plek, 2) de hele plaat net uit de oven, 3) een brok die net doormidden breekt.",
+      "altTekst": "Een schaal met grove, goudbruine speculaasbrokken met amandelschaafsel."
+    },
+    "story": [
+      {
+        "frame": 1,
+        "tekst": "Speculaasbrokken-dag! Het ruikt hier naar december 🍪",
+        "beeld": "De ingrediënten op het aanrecht met de speculaaskruiden vooraan.",
+        "sticker": "emoji-slider",
+        "stickerTekst": "Hoe dol ben jij op speculaas?"
+      },
+      {
+        "frame": 2,
+        "tekst": "Koude boter erdoor wrijven. Snel werken!",
+        "beeld": "Close-up van handen die boter door het meel wrijven.",
+        "sticker": "geen"
+      },
+      {
+        "frame": 3,
+        "tekst": "Eén dikke plaat, amandelen erop",
+        "beeld": "De uitgerolde deegplaat met amandelschaafsel op de bakplaat.",
+        "sticker": "poll",
+        "stickerTekst": "Amandelen of puur?"
+      },
+      {
+        "frame": 4,
+        "tekst": "Afgekoeld? Dan mag er gebroken worden!",
+        "beeld": "Handen die de gebakken plaat in brokken breken.",
+        "sticker": "vraag",
+        "stickerTekst": "Wat is jouw favoriete decembertraktatie?"
+      },
+      {
+        "frame": 5,
+        "tekst": "Wil je het recept? Reageer op de post! 💌",
+        "beeld": "Een schaal brokken, iemand pakt er één.",
+        "sticker": "geen"
+      }
+    ],
+    "hashtags": [
+      "#ProudDisaster",
+      "#bubblybakery",
+      "#speculaas",
+      "#speculaasbrokken",
+      "#sinterklaas",
+      "#zelfbakken",
+      "#koekjesbakken",
+      "#speculaaskruiden",
+      "#homebaking",
+      "#christmasbaking"
+    ],
+    "boodschappen": [
+      {
+        "afdeling": "Brood & bakken",
+        "items": [
+          "250 g bloem",
+          "150 g donkerbruine basterdsuiker",
+          "1 tl bakpoeder",
+          "50 g amandelschaafsel of grof gehakte amandelen"
+        ]
+      },
+      {
+        "afdeling": "Zuivel & eieren",
+        "items": [
+          "150 g roomboter",
+          "3–4 el melk"
+        ]
+      },
+      {
+        "afdeling": "Kruiden & specerijen",
+        "items": [
+          "15 g speculaaskruiden (ca. 2 el)"
+        ]
+      },
+      {
+        "afdeling": "Al in huis?",
+        "items": [
+          "Zout",
+          "Bakpapier",
+          "Keukenfolie"
+        ]
+      }
+    ],
+    "tip": "Film het breken van de plaat in slow motion. Dat knapperige moment doet het altijd goed in je story."
+  }
+}
