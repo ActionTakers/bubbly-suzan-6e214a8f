@@ -1,0 +1,25 @@
+{
+ "type": "bericht",
+ "verzoek": "FA-KAARTEN3",
+ "status": "klaar",
+ "titel": "Nieuwe vorm voor je receptkaarten",
+ "bericht": "De receptkaarten hebben een nieuwe vorm: elke kaart heeft nu 3 fasen met 3 stappen, en grotere hele foto's, in de stijl van je site. Kijk er even naar, bijvoorbeeld bij Oma's Cake, en laat me weten of je het mooi vindt.",
+ "lijst": [
+  {
+   "kop": "Kijk even",
+   "inleiding": "Tik op een recept om de kaart te openen. Je kunt de kaart daar ook downloaden.",
+   "items": [
+    {
+     "naam": "Oma's Cake",
+     "waarom": "Een mooi voorbeeld van de nieuwe kaarten.",
+     "link": "https://bubblybakery.nl/recepten/omas-cake/"
+    },
+    {
+     "naam": "Al je recepten",
+     "waarom": "Hier staan al je recepten, elk met de nieuwe kaart erbij.",
+     "link": "https://bubblybakery.nl/recepten/"
+    }
+   ]
+  }
+ ]
+}
