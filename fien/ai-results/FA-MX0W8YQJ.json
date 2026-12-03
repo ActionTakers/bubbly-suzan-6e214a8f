@@ -1,0 +1,45 @@
+{
+  "type": "bericht",
+  "verzoek": "FA-MX0W8YQJ",
+  "status": "klaar",
+  "titel": "Van filmpjes en spraakmemo's naar een workshop",
+  "bericht": "Wat fijn dat je per stap al een filmpje en een spraakmemo hebt. Dat is al het grootste werk. Hier is een rustig voorstel om er een echte workshop van te maken.",
+  "lijst": [
+    {
+      "kop": "Zo zou ik het opbouwen",
+      "inleiding": "Eén recept is één workshop, in korte stappen.",
+      "items": [
+        {
+          "naam": "1. Kies één recept",
+          "waarom": "Begin klein met één recept waar je de meeste filmpjes van hebt."
+        },
+        {
+          "naam": "2. Zet de stappen op volgorde",
+          "waarom": "Per stap: filmpje, spraakmemo en een korte tekst eronder."
+        },
+        {
+          "naam": "3. Voeg een startles toe",
+          "waarom": "Wat heb je nodig, hoeveel tijd, en wat gaan we maken."
+        },
+        {
+          "naam": "4. Sluit af met een eindles",
+          "waarom": "Het resultaat, een tip en een kleine opdracht voor thuis."
+        },
+        {
+          "naam": "5. Kijk waar hij komt te staan",
+          "waarom": "Dat is een keuze voor jou. Ik zet de opties klaar."
+        }
+      ]
+    },
+    {
+      "kop": "Wat ik van je nodig heb",
+      "items": [
+        {
+          "naam": "Met welk recept beginnen we?",
+          "waarom": "Dan zoek ik de bijbehorende filmpjes en memo's in je Drive en zet ze op volgorde."
+        }
+      ]
+    }
+  ],
+  "tip": "Dit is een voorstel. Jij beslist over de opzet."
+}

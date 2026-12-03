@@ -1,0 +1,23 @@
+{
+  "type": "bericht",
+  "verzoek": "FA-MX7I577Q",
+  "status": "klaar",
+  "titel": "Taak: de foto bij oma's cake controleren",
+  "bericht": "Ik heb het als taak voor je opgeschreven: de foto bij het recept van oma's cake klopt niet en moet worden gecontroleerd en aangepast.",
+  "lijst": [
+    {
+      "kop": "De taak",
+      "items": [
+        {
+          "naam": "Foto bij oma's cake controleren",
+          "waarom": "Kijk welke foto er nu staat en welke foto er hoort te staan."
+        },
+        {
+          "naam": "Juiste foto aanleveren",
+          "waarom": "Stuur me de juiste foto, dan zet ik het klaar voor jou om te bekijken."
+        }
+      ]
+    }
+  ],
+  "tip": "Er verandert niets op de site voordat jij het goedvindt."
+}
