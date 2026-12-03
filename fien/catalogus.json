@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-11-29T10:42:33Z",
+ "gemaakt": "2026-12-03T00:45:43Z",
  "recepten": [
   {
    "naam": "Aardbeienslagroom",
@@ -402,6 +402,13 @@
    "app": "FA-CBHPYV"
   },
   {
+   "naam": "Speculaasbrokken",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-6E5K8S"
+  },
+  {
    "naam": "Superzachte Witte Bakkersbolletjes",
    "waar": [
     "site"
@@ -686,6 +693,20 @@
     "app"
    ],
    "app": "FA-CBTAJY"
+  },
+  {
+   "naam": "Speculaasbrokken niet knapperig? Zo los je het op",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-6NXCYD"
+  },
+  {
+   "naam": "Taaitaai hard geworden? Zo los je het op",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-67A6KE"
   },
   {
    "naam": "Waarom Zakt Mijn Cake In? 5 Oorzaken + Oplossingen",
