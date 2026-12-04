@@ -1,0 +1,121 @@
+{
+  "fienrecept": 1,
+  "_uitleg": "Fien AI uitwerking FA-96C3VI: variatie op Oma's Cake (bestaat al op de site). Bubbly 3×3. Geen prijzen, geen allergie- of dieetclaims.",
+  "verzoek": "FA-96C3VI",
+  "titel": "Oma's Cake met sinaasappel en kaneel",
+  "ondertitel": "Een variatie op oma's roombotercake — zacht, geurig en perfect voor de wintermaanden, ca. 10–12 plakken, in ca. 1 uur 20 min + afkoelen",
+  "tags": [
+    "oma's cake",
+    "cake",
+    "variatie",
+    "sinaasappel",
+    "kaneel",
+    "winter",
+    "workshop"
+  ],
+  "ingredienten": [
+    "Beslag: 200 g roomboter, op kamertemperatuur",
+    "Beslag: 200 g kristalsuiker",
+    "Beslag: 1 zakje vanillesuiker (8 g)",
+    "Beslag: 4 eieren (M), op kamertemperatuur",
+    "Beslag: 200 g zelfrijzend bakmeel",
+    "Beslag: 1 snuf zout",
+    "Beslag: rasp van 1 sinaasappel",
+    "Beslag: 1 tl kaneel"
+  ],
+  "benodigdheden": [
+    "Cakevorm (ca. 25 cm)",
+    "Handmixer",
+    "Fijne zeef",
+    "Rasp",
+    "Keukenweegschaal",
+    "Rooster"
+  ],
+  "fases": [
+    {
+      "naam": "VOORBEREIDEN",
+      "doel": "alles klaar en op kamertemperatuur, zodat het beslag mooi glad wordt.",
+      "stappen": [
+        {
+          "werkwoord": "Verwarm",
+          "beschrijving": "Verwarm de oven voor op 165 °C boven-/onderwarmte en vet de cakevorm goed in met boter.",
+          "type": "Chaos Alert",
+          "tip": "Een slecht ingevette vorm betekent een cake die aan de randen blijft plakken."
+        },
+        {
+          "werkwoord": "Rasp",
+          "beschrijving": "Rasp de schil van de sinaasappel. Alleen het oranje deel, het witte is bitter.",
+          "type": "Bubbly Tip",
+          "tip": "Rasp de sinaasappel vóór je hem uitperst of aansnijdt; dat gaat veel makkelijker."
+        },
+        {
+          "werkwoord": "Zeef",
+          "beschrijving": "Zeef het zelfrijzend bakmeel samen met het zout en de kaneel in een kom.",
+          "type": "Bubbly Tip",
+          "tip": "Zo zit de kaneel overal in en krijg je geen kruidenklontjes."
+        }
+      ]
+    },
+    {
+      "naam": "MIXEN",
+      "doel": "een luchtig, glad beslag zonder schifting.",
+      "stappen": [
+        {
+          "werkwoord": "Klop",
+          "beschrijving": "Klop de boter met de suiker en vanillesuiker 5 tot 7 minuten licht en luchtig.",
+          "type": "Bubbly Tip",
+          "tip": "Het beslag moet bijna wit zijn. Dat is de basis van een luchtige cake."
+        },
+        {
+          "werkwoord": "Voeg toe",
+          "beschrijving": "Klop de eieren één voor één erdoor. Voeg bij elk ei een eetlepel bakmeel toe tegen schiften.",
+          "type": "Chaos Alert",
+          "tip": "Koude eieren in zachte boter geven een klonterig beslag. Haal ze ruim van tevoren uit de koelkast."
+        },
+        {
+          "werkwoord": "Vouw",
+          "beschrijving": "Spatel de rest van het meel en de sinaasappelrasp voorzichtig onder het beslag. Niet harder roeren dan nodig.",
+          "type": "Bubbly Tip",
+          "tip": "Vouwen houdt de lucht erin; te veel roeren maakt de cake taai."
+        }
+      ]
+    },
+    {
+      "naam": "BAKKEN",
+      "doel": "een goudbruine cake met een mooie scheurkorst.",
+      "stappen": [
+        {
+          "werkwoord": "Schep",
+          "beschrijving": "Schep het beslag in de vorm en strijk de bovenkant glad.",
+          "type": "Bubbly Tip",
+          "tip": "Tik de vorm even op het aanrecht om grote luchtbellen te verjagen."
+        },
+        {
+          "werkwoord": "Bak",
+          "beschrijving": "Bak de cake ca. 60 minuten in het midden van de oven, tot een satéprikker er schoon uitkomt.",
+          "type": "Chaos Alert",
+          "tip": "Open de ovendeur de eerste 40 minuten niet, anders zakt je cake in."
+        },
+        {
+          "werkwoord": "Koel",
+          "beschrijving": "Laat de cake 10 minuten in de vorm staan en daarna op een rooster helemaal afkoelen.",
+          "type": "Bubbly Tip",
+          "tip": "Stort hem niet gloeiend heet uit de vorm. Geduld wordt beloond met hele plakken."
+        }
+      ]
+    }
+  ],
+  "bewaren": "Goed afgesloten bewaar je de cake op kamertemperatuur 3 tot 4 dagen. Plakjes kun je invriezen en zo uit de vriezer laten ontdooien.",
+  "variaties": [
+    "Citroen: vervang de sinaasappel door citroen",
+    "Glazuur: besprenkel met een dun laagje poedersuiker en sinaasappelsap",
+    "Chocolade: voeg een handje fijngehakte chocolade toe aan het beslag",
+    "Kruidig: voeg een snufje kardemom toe voor een winterse twist"
+  ],
+  "bekentenis": "Toen ik voor het eerst sinaasappel door de cake deed, rasp ik per ongeluk ook het witte deel mee. De cake was bitter en we hebben er om gelachen. Nu rasp ik heel voorzichtig: alleen het oranje, en geduldig.",
+  "mantra": "Zacht beslag, geduld in de oven, rust bij het afkoelen.",
+  "bron": [
+    "BRON: variatie op Oma's Cake van bubblybakery.nl/recepten/omas-cake/",
+    "FA-96C3VI (fien-v15) — hoeveelheden en tijden zijn richting; ovens verschillen."
+  ]
+}
