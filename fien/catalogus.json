@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-04T03:22:18Z",
+ "gemaakt": "2026-12-05T10:57:24Z",
  "recepten": [
   {
    "naam": "Aardbeienslagroom",
@@ -250,6 +250,13 @@
    "app": "FA-O8WXWV"
   },
   {
+   "naam": "Kletskoppen",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-9BW481"
+  },
+  {
    "naam": "Kokosbollen",
    "waar": [
     "drive"
@@ -328,6 +335,13 @@
     "drive"
    ],
    "site": "https://bubblybakery.nl/recepten/omas-cake/"
+  },
+  {
+   "naam": "Oma's Cake met sinaasappel en kaneel",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-96C3VI"
   },
   {
    "naam": "Pecan pie met karamel",
