@@ -1,0 +1,199 @@
+{
+  "fienrecept": 1,
+  "_uitleg": "Fien AI uitwerking FA-GFL731 Knapperige Parmezaan-crisps. Alleen een foto (geen tekst) van een verpakking 'Parmesan Cheese Crisps' van een bakkerij: dunne, gebakken crisps van oude Parmezaan. Opgevat als receptwens: zelfgemaakte Parmezaan-kaaschips/crisps. Nieuw recept (staat nog niet in Alles wat je al hebt). Wel verwant aan 'Cheesy Crunch Squares' (site): dat zijn kaaskoekjes van deeg met boter en bloem, terwijl deze crisps van alleen geraspte Parmezaan zijn, dun, kantig en zonder deeg. Daarom geen variatie, maar een eigen recept. Bubbly 3×3. Geen prijzen, geen allergie-claims.",
+  "verzoek": "FA-GFL731",
+  "titel": "Knapperige Parmezaan-crisps",
+  "ondertitel": "Flinterdunne, kantige kaaskoekjes van alleen geraspte oude Parmezaan — Italiaans heet dit frico — voor ± 12 stuks, in ca. 20 minuten",
+  "tags": [
+    "parmezaan",
+    "kaascrisps",
+    "kaaschips",
+    "frico",
+    "borrelhapje",
+    "krokant",
+    "hartig",
+    "italiaans"
+  ],
+  "ingredienten": [
+    "Crisps: 100 g oude Parmezaan (bijv. Parmigiano Reggiano), in een stuk",
+    "Optioneel: versgemalen zwarte peper",
+    "Optioneel: een klein snufje gedroogde rozemarijn of tijm"
+  ],
+  "benodigdheden": [
+    "Blokrasp (de middelgrote gaatjes)",
+    "Bakplaat + bakpapier",
+    "Eetlepel",
+    "Dunne spatel of paletmes",
+    "Rooster om af te koelen",
+    "Keukenpapier"
+  ],
+  "fases": [
+    {
+      "naam": "RASPEN & VOORBEREIDEN",
+      "doel": "luchtige, fijne Parmezaan-sliertjes die straks mooi samensmelten.",
+      "stappen": [
+        {
+          "werkwoord": "Verwarm",
+          "beschrijving": "Verwarm de oven voor op 200 °C (hetelucht 180 °C) en bekleed een bakplaat met bakpapier.",
+          "type": "Bubbly Tip",
+          "tip": "Gebruik echt bakpapier. Op aluminiumfolie of een ingevette plaat blijft de gesmolten kaas plakken."
+        },
+        {
+          "werkwoord": "Rasp",
+          "beschrijving": "Rasp de Parmezaan op de middelgrote gaatjes van de blokrasp tot fijne sliertjes. Je hebt ongeveer 100 g nodig, dat is ruim 1 kop.",
+          "type": "Chaos Alert",
+          "tip": "Kant-en-klare geraspte Parmezaan uit een zakje smelt vaak minder mooi samen. Zelf raspen van een stuk geeft de mooiste kant."
+        },
+        {
+          "werkwoord": "Roer",
+          "beschrijving": "Maak met je vingers eventuele klontjes in de geraspte kaas los, zodat alles luchtig is. Zet peper en kruiden klaar als je die wilt gebruiken.",
+          "type": "Bubbly Tip",
+          "tip": "Luchtige sliertjes kun je makkelijker dun en gelijkmatig verdelen dan een samengeperste klont."
+        }
+      ]
+    },
+    {
+      "naam": "HOOPJES VORMEN",
+      "doel": "dunne, gelijke rondjes met genoeg ruimte om uit te lopen.",
+      "stappen": [
+        {
+          "werkwoord": "Schep",
+          "beschrijving": "Schep met een eetlepel 12 hoopjes kaas op de bakplaat. Laat ongeveer 5 cm ruimte tussen de hoopjes.",
+          "type": "Chaos Alert",
+          "tip": "De kaas loopt in de oven nog wat uit. Te dicht op elkaar? Dan bak je één grote kaasplaat."
+        },
+        {
+          "werkwoord": "Druk",
+          "beschrijving": "Druk elk hoopje met je vingers voorzichtig plat tot een dun, gelijkmatig rondje van ongeveer 6 cm.",
+          "type": "Bubbly Tip",
+          "tip": "Dun en overal even dik = overal even knapperig. Een dikke bobbel in het midden blijft taai."
+        },
+        {
+          "werkwoord": "Bestrooi",
+          "beschrijving": "Strooi naar smaak een beetje versgemalen peper of een klein snufje rozemarijn of tijm over de rondjes.",
+          "type": "Bubbly Tip",
+          "tip": "Weinig is genoeg. De Parmezaan zelf heeft al een volle, hartige smaak."
+        }
+      ]
+    },
+    {
+      "naam": "BAKKEN & AFKOELEN",
+      "doel": "goudgele, kantige crisps die knappen als een cracker.",
+      "stappen": [
+        {
+          "werkwoord": "Bak",
+          "beschrijving": "Bak de crisps 5–7 minuten in het midden van de oven, tot de kaas gesmolten is en de randjes goudbruin zijn.",
+          "type": "Chaos Alert",
+          "tip": "Van goud naar donkerbruin gaat heel snel. Blijf bij de oven staan, want te donkere crisps smaken bitter."
+        },
+        {
+          "werkwoord": "Wacht",
+          "beschrijving": "Haal de bakplaat uit de oven en laat de crisps 2–3 minuten op de plaat liggen. Ze worden pas hard als ze afkoelen.",
+          "type": "Bubbly Tip",
+          "tip": "Nog warm zijn ze zacht en buigzaam. Precies het moment om ze over een deegroller te leggen voor een gebogen tuile."
+        },
+        {
+          "werkwoord": "Koel",
+          "beschrijving": "Maak de crisps los met een dunne spatel en leg ze op een rooster om helemaal af te koelen. Pas dan zijn ze echt knapperig.",
+          "type": "Bubbly Tip",
+          "tip": "Nog chewy na het afkoelen? Leg ze een minuutje terug in de oven en laat ze opnieuw afkoelen."
+        }
+      ]
+    }
+  ],
+  "bewaren": "Helemaal afgekoeld in een goed afgesloten trommel op kamertemperatuur, met een vel bakpapier tussen de lagen. Zo blijven ze een paar dagen knapperig.",
+  "variaties": [
+    "Pittig: strooi een snufje chilivlokken of gerookte paprikapoeder over de rondjes",
+    "Zaadjes: strooi wat sesamzaad of maanzaad over de kaas voor extra crunch",
+    "Tuiles: leg de warme crisps over een deegroller voor sierlijk gebogen vormpjes",
+    "Bakjes: druk de warme crisps in een muffinvorm tot kleine kommetjes voor een dip",
+    "Bij de soep: verkruimel een crisp over tomatensoep of een salade"
+  ],
+  "bekentenis": "Wist je dat deze dunne kaaskoekjes in Italië 'frico' heten? In Friuli, in het noordoosten van Italië, maakten boeren vroeger al een krokant hapje van restjes kaas. Niets ging verloren. Mijn eigen Proud Disaster: ik schepte twaalf hoopjes veel te dicht op elkaar. Uit de oven kwam één grote, kantige kaasplaat. Ik heb hem in stukken gebroken, op de borrelplank gelegd, en hij was als eerste op.",
+  "mantra": "Dun spreiden, ver uit elkaar, op tijd eruit. Knappen doen ze pas als ze afkoelen.",
+  "bron": [
+    "BRON: klassieke Parmezaan-crisps / frico (alleen geraspte Parmezaan, gebakken op bakpapier), in eigen woorden",
+    "FA-GFL731 (fien-v15-19) — hoeveelheden en tijden zijn richting; ovens verschillen."
+  ],
+  "pakket": {
+    "pakketVersie": 1,
+    "status": "concept",
+    "post": {
+      "eersteZin": "Flinterdunne Parmezaan-crisps, gemaakt van één ingrediënt. En ze kraken heerlijk! 🧀",
+      "caption": "Flinterdunne Parmezaan-crisps, gemaakt van één ingrediënt. En ze kraken heerlijk! 🧀\n\nAlleen geraspte oude Parmezaan. Geen deeg, geen gedoe.\n\nKleine hoopjes op bakpapier, dun platdrukken, en de oven doet de rest.\n\nEerlijk is eerlijk: ik zette twaalf hoopjes veel te dicht op elkaar. Het werd één grote kaasplaat. Proud Disaster™. 💛\n\nIk brak hem in stukken en legde ze op de borrelplank. Als eerste op.\n\nDun spreiden, ver uit elkaar, op tijd eruit.\n\nEn jij: zo bij de borrel, of verkruimeld over de soep? Vertel het me hieronder! 👇\n\nWil je het recept? Zet 'RECEPT' in de reacties. 💌",
+      "fotoIdee": "Carrousel: 1) jouw inspiratiefoto van de Parmezaan-crisps, 2) de hoopjes geraspte kaas op de bakplaat, 3) een stapeltje goudgele crisps op een borrelplank.",
+      "altTekst": "Dunne, kantige goudgele crisps van gebakken Parmezaan op een borrelplank."
+    },
+    "story": [
+      {
+        "frame": 1,
+        "tekst": "Kijk wat ik zag… dit wil ik zelf maken! 🧀",
+        "beeld": "Jouw eigen inspiratiefoto van de Parmezaan-crisps.",
+        "sticker": "emoji-slider",
+        "stickerTekst": "Hoe dol ben jij op kaas?"
+      },
+      {
+        "frame": 2,
+        "tekst": "Eén ingrediënt: zelf geraspte oude Parmezaan",
+        "beeld": "Close-up van je handen die Parmezaan raspen.",
+        "sticker": "geen"
+      },
+      {
+        "frame": 3,
+        "tekst": "Kleine hoopjes, dun platdrukken, ver uit elkaar",
+        "beeld": "De hoopjes kaas op de bakplaat, voordat ze de oven in gaan.",
+        "sticker": "poll",
+        "stickerTekst": "Wist jij dat dit kan? Ja / Nee"
+      },
+      {
+        "frame": 4,
+        "tekst": "Uit de oven: goudgeel en vol kantjes",
+        "beeld": "De bakplaat net uit de oven, met de gesmolten, kantige rondjes.",
+        "sticker": "geen"
+      },
+      {
+        "frame": 5,
+        "tekst": "Krak! Wil je het recept? 👇",
+        "beeld": "Een afgekoelde crisp die doormidden breekt.",
+        "sticker": "vraag",
+        "stickerTekst": "Typ 'ja' en ik deel het!"
+      }
+    ],
+    "hashtags": [
+      "#ProudDisaster",
+      "#bubblybakery",
+      "#parmezaancrisps",
+      "#kaaschips",
+      "#borrelhapje",
+      "#frico",
+      "#hartigbakken",
+      "#zelfgemaakt",
+      "#parmesancrisps",
+      "#cheesecrisps",
+      "#snackideas"
+    ],
+    "boodschappen": [
+      {
+        "afdeling": "Kaas",
+        "items": [
+          "Oude Parmezaan in een stuk (100 g)"
+        ]
+      },
+      {
+        "afdeling": "Kruiden & specerijen",
+        "items": [
+          "Zwarte peper (optioneel)",
+          "Gedroogde rozemarijn of tijm (optioneel)"
+        ]
+      },
+      {
+        "afdeling": "Al in huis?",
+        "items": [
+          "Bakpapier",
+          "Keukenpapier"
+        ]
+      }
+    ],
+    "tip": "Breek een crisp voor de camera doormidden. Dat krakende geluid laat meteen zien hoe knapperig ze zijn."
+  }
+}
