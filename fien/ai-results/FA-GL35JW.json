@@ -1,0 +1,243 @@
+{
+ "fienrecept": 1,
+ "_uitleg": "Fien AI uitwerking FA-GL35JW Kersenpie met roosterdeksel. Alleen een foto (geen tekst) van een verpakt punt taart met het etiket 'Cherry': een Amerikaanse cherry pie met krokante korst en donkerrode kersenvulling. Opgevat als receptwens: zelfgemaakte kersenpie. Nieuw recept (staat nog niet in Alles wat je al hebt). Verwant aan 'Pecan pie met karamel' (zelfde soort pie-bodem), maar met een kersenvulling en een deeglid als rooster, dus een eigen recept. Bubbly 3×3. Geen prijzen, geen allergie-claims.",
+ "verzoek": "FA-GL35JW",
+ "titel": "Kersenpie met roosterdeksel",
+ "ondertitel": "Amerikaanse cherry pie met een boterige, krokante korst en een glanzende vulling van donkere kersen — voor een pievorm van 23 cm (± 8 punten), in ca. 1½ uur plus afkoeltijd",
+ "tags": [
+  "kersenpie",
+  "cherry pie",
+  "kersen",
+  "pie",
+  "taart",
+  "roosterdeksel",
+  "amerikaans",
+  "fruittaart"
+ ],
+ "ingredienten": [
+  "Deeg: 330 g bloem",
+  "Deeg: 220 g koude ongezouten boter, in blokjes",
+  "Deeg: 1 el kristalsuiker",
+  "Deeg: ½ tl zout",
+  "Deeg: 7–9 el ijskoud water",
+  "Vulling: 2 potten ontpitte kersen op sap (± 700 g uitgelekt) of 800 g diepvrieskersen, ontdooid en uitgelekt",
+  "Vulling: 120 g kristalsuiker",
+  "Vulling: 35 g maizena",
+  "Vulling: 1 el citroensap",
+  "Vulling: ½ tl vanille-extract",
+  "Vulling: een snufje kaneel (optioneel)",
+  "Vulling: 15 g boter, in kleine blokjes",
+  "Afwerking: 1 ei + 1 el melk, losgeklopt",
+  "Afwerking: 1 el grove kristalsuiker of rietsuiker"
+ ],
+ "benodigdheden": [
+  "Pievorm van 23 cm",
+  "Grote kom",
+  "Deegroller",
+  "Mes of pizzasnijder",
+  "Pannetje",
+  "Bakkwast",
+  "Bakplaat (om druppels op te vangen)",
+  "Huishoudfolie",
+  "Rooster om af te koelen"
+ ],
+ "fases": [
+  {
+   "naam": "DEEG & KOELEN",
+   "doel": "een koud, boterig deeg dat straks krokant en schilferig bakt.",
+   "stappen": [
+    {
+     "werkwoord": "Wrijf",
+     "beschrijving": "Meng bloem, suiker en zout in een kom. Wrijf de koude boterblokjes er met je vingertoppen door tot je kruimels ziet met nog wat stukjes boter ter grootte van een erwt.",
+     "type": "Bubbly Tip",
+     "tip": "Die zichtbare stukjes boter zijn je geheim: in de oven worden ze stoom en krijg je laagjes in je korst."
+    },
+    {
+     "werkwoord": "Kneed",
+     "beschrijving": "Sprenkel er eetlepel voor eetlepel het ijswater over en druk het deeg kort samen tot het net bij elkaar blijft. Verdeel in twee bollen, een iets grotere en een kleinere.",
+     "type": "Chaos Alert",
+     "tip": "Niet te lang kneden en niet te veel water. Dan wordt je korst taai in plaats van krokant."
+    },
+    {
+     "werkwoord": "Koel",
+     "beschrijving": "Druk beide bollen plat tot een schijf, wikkel ze in huishoudfolie en laat ze minstens 1 uur in de koelkast rusten.",
+     "type": "Bubbly Tip",
+     "tip": "Koud deeg rolt makkelijker uit en krimpt minder in de oven. Je kunt het deeg ook een dag van tevoren maken."
+    }
+   ]
+  },
+  {
+   "naam": "VULLING & ROOSTER",
+   "doel": "een glanzende kersenvulling onder een mooi gevlochten deegrooster.",
+   "stappen": [
+    {
+     "werkwoord": "Kook",
+     "beschrijving": "Doe de uitgelekte kersen met suiker, maizena, citroensap, vanille en eventueel kaneel in een pannetje. Verwarm al roerend tot het sap helder en gebonden is, ongeveer 3–4 minuten. Laat afkoelen.",
+     "type": "Chaos Alert",
+     "tip": "Overslaan is verleidelijk, maar zonder binden loopt de vulling straks als soep uit je taart."
+    },
+    {
+     "werkwoord": "Bekleed",
+     "beschrijving": "Verwarm de oven voor op 220 °C (hetelucht 200 °C). Rol de grootste deegschijf uit tot ± 30 cm, bekleed de pievorm en laat de rand over de vorm hangen. Schep de afgekoelde vulling erin en verdeel de boterblokjes erover.",
+     "type": "Bubbly Tip",
+     "tip": "Rol vanuit het midden naar buiten en draai het deeg steeds een kwartslag. Zo blijft het mooi rond."
+    },
+    {
+     "werkwoord": "Vlecht",
+     "beschrijving": "Rol de tweede schijf uit en snijd er 8–10 repen van ± 2 cm. Leg ze kruislings als rooster over de vulling, snijd de randen bij en duw ze met een vork aan.",
+     "type": "Bubbly Tip",
+     "tip": "Geen zin in vlechten? Leg de repen gewoon kruislings over elkaar. Het ziet er net zo uitnodigend uit."
+    }
+   ]
+  },
+  {
+   "naam": "BAKKEN & OPSTIJVEN",
+   "doel": "een goudbruine korst met een vulling die mooi blijft staan bij het aansnijden.",
+   "stappen": [
+    {
+     "werkwoord": "Bestrijk",
+     "beschrijving": "Bestrijk het rooster en de rand met het losgeklopte ei en bestrooi met de grove suiker. Zet de pie op een bakplaat.",
+     "type": "Bubbly Tip",
+     "tip": "De bakplaat eronder vangt druppels kersensap op. Dat scheelt je een avond ovenschrobben."
+    },
+    {
+     "werkwoord": "Bak",
+     "beschrijving": "Bak de pie 20 minuten op 220 °C. Zet de oven dan op 190 °C (hetelucht 170 °C) en bak nog 35–45 minuten, tot de korst goudbruin is en de vulling ook in het midden borrelt.",
+     "type": "Chaos Alert",
+     "tip": "Wordt de rand te snel bruin? Leg er een ringetje aluminiumfolie omheen en bak rustig verder."
+    },
+    {
+     "werkwoord": "Wacht",
+     "beschrijving": "Laat de pie minstens 3 uur op een rooster afkoelen voordat je hem aansnijdt.",
+     "type": "Chaos Alert",
+     "tip": "Warm aansnijden = kersenrivier op je bord. Tijdens het afkoelen wordt de vulling stevig."
+    }
+   ]
+  }
+ ],
+ "bewaren": "Afgedekt op kamertemperatuur 1 dag, daarna in de koelkast nog 2–3 dagen. Even 10 minuten in een warme oven en de korst is weer krokant.",
+ "variaties": [
+  "Crumble-top: vervang het rooster door een kruimellaag van boter, bloem, suiker en havermout",
+  "Kers & amandel: vervang de vanille door een paar druppels amandelaroma",
+  "Hele deksel: leg de tweede deegschijf er heel op, snijd een paar sneetjes erin en steek er hartjes uit voor erbovenop",
+  "Mini-pies: bak ze in een muffinvorm, korter en goed in de gaten houden",
+  "Bosvruchten: vervang de helft van de kersen door bramen of blauwe bessen"
+ ],
+ "bekentenis": "Wist je dat het beroemdste kersenverhaal van Amerika niet waar is? Het verhaal dat de jonge George Washington een kersenboom omhakte en zei 'Ik kan niet liegen', is later bedacht door een schrijver. Toch eet half Amerika op 20 februari kersenpie. Mijn eigen Proud Disaster: ik kon niet wachten en sneed mijn eerste kersenpie lauwwarm aan. Er stroomde een rode rivier over het bord. We hebben hem met lepels gegeten, en eerlijk? Het was heerlijk.",
+ "mantra": "Koude boter, gebonden vulling, geduld bij het afkoelen. Dan blijft elke punt staan.",
+ "bron": [
+  "BRON: klassieke Amerikaanse cherry pie (boterdeeg met roosterdeksel, kersenvulling gebonden met maizena), in eigen woorden",
+  "FA-GL35JW (fien-v15-19) — hoeveelheden en tijden zijn richting; ovens verschillen."
+ ],
+ "pakket": {
+  "pakketVersie": 1,
+  "status": "concept",
+  "post": {
+   "eersteZin": "Een punt kersenpie met een krokant rooster. Daar word ik zo blij van! 🍒",
+   "caption": "Een punt kersenpie met een krokant rooster. Daar word ik zo blij van! 🍒\n\nBoterig deeg, donkere kersen en een vleugje vanille.\n\nRepen deeg kruislings erover, een beetje suiker erop, de oven in.\n\nEerlijk is eerlijk: ik sneed mijn eerste pie veel te warm aan.\n\nEr stroomde een rode rivier over het bord. Proud Disaster™. 💛\n\nWe aten hem met lepels. Nog steeds heerlijk.\n\nKoude boter, gebonden vulling, geduld bij het afkoelen.\n\nEn jij: met slagroom, ijs of gewoon puur? Vertel het me hieronder! 👇\n\nWil je het recept? Zet 'RECEPT' in de reacties. 💌",
+   "fotoIdee": "Carrousel: 1) jouw inspiratiefoto van de punt kersenpie, 2) het deegrooster over de kersenvulling vóór de oven, 3) een aangesneden punt op een bordje met een bolletje ijs.",
+   "altTekst": "Een punt kersenpie met een goudbruin deegrooster en donkerrode kersenvulling op een bordje."
+  },
+  "story": [
+   {
+    "frame": 1,
+    "tekst": "Kijk wat ik zag… deze wil ik zelf bakken! 🍒",
+    "beeld": "Jouw eigen inspiratiefoto van de punt kersenpie.",
+    "sticker": "emoji-slider",
+    "stickerTekst": "Hoe dol ben jij op kersen?"
+   },
+   {
+    "frame": 2,
+    "tekst": "Koude boter erdoor, stukjes mogen blijven",
+    "beeld": "Close-up van je vingers die boter door de bloem wrijven.",
+    "sticker": "geen"
+   },
+   {
+    "frame": 3,
+    "tekst": "Rooster vlechten of gewoon kruislings leggen?",
+    "beeld": "Je handen die de deegrepen over de kersenvulling leggen.",
+    "sticker": "poll",
+    "stickerTekst": "Vlechten / Kruislings"
+   },
+   {
+    "frame": 4,
+    "tekst": "Uit de oven: goudbruin en borrelend",
+    "beeld": "De pie net uit de oven, met borrelende kersen tussen het rooster.",
+    "sticker": "geen"
+   },
+   {
+    "frame": 5,
+    "tekst": "Eerst afkoelen… dan pas aansnijden! Recept? 👇",
+    "beeld": "Het mes dat een mooie punt uit de afgekoelde pie snijdt.",
+    "sticker": "vraag",
+    "stickerTekst": "Typ 'ja' en ik deel het!"
+   }
+  ],
+  "hashtags": [
+   "#ProudDisaster",
+   "#bubblybakery",
+   "#kersenpie",
+   "#kersentaart",
+   "#zelfgebakken",
+   "#taartbakken",
+   "#bakkenmetliefde",
+   "#fruittaart",
+   "#cherrypie",
+   "#piebaking",
+   "#homebaking"
+  ],
+  "boodschappen": [
+   {
+    "afdeling": "Brood & bakken",
+    "items": [
+     "Bloem (330 g)",
+     "Kristalsuiker (± 135 g, ook voor het deeg)",
+     "Maizena (35 g)",
+     "Vanille-extract (½ tl)",
+     "Grove kristalsuiker of rietsuiker (1 el)"
+    ]
+   },
+   {
+    "afdeling": "Zuivel & eieren",
+    "items": [
+     "Ongezouten boter (± 235 g)",
+     "Ei (1)",
+     "Melk (1 el)"
+    ]
+   },
+   {
+    "afdeling": "Houdbaar & potten",
+    "items": [
+     "Ontpitte kersen op sap (2 potten, ± 700 g uitgelekt)"
+    ]
+   },
+   {
+    "afdeling": "Groente & fruit",
+    "items": [
+     "Citroen (voor 1 el sap)"
+    ]
+   },
+   {
+    "afdeling": "Kruiden & specerijen",
+    "items": [
+     "Kaneel (snufje, optioneel)"
+    ]
+   },
+   {
+    "afdeling": "Diepvries",
+    "items": [
+     "Of in plaats van de potten: diepvrieskersen (800 g)"
+    ]
+   },
+   {
+    "afdeling": "Al in huis?",
+    "items": [
+     "Zout",
+     "Huishoudfolie",
+     "Aluminiumfolie"
+    ]
+   }
+  ],
+  "tip": "Film het moment dat je een afgekoelde punt eruit tilt. Een vulling die mooi blijft staan, laat meteen zien dat geduld loont."
+ }
+}
