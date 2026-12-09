@@ -1,0 +1,238 @@
+{
+  "fienrecept": 1,
+  "_uitleg": "Fien AI uitwerking FA-GFKNQ8 Vanillecupcakes met mascarponeroom en bosfruit. Alleen een foto (geen tekst): vitrine met vanillecupcakes, een witte roomtopping en vers bosfruit (framboos, braam, blauwe bes). Suzan heeft al 'Basis Vanille Muffins' (site) in Alles wat je al hebt, dus dit is een variatie daarop: dezelfde basis, als cupcake met roomtopping en fruit. Bubbly 3×3. Geen prijzen, geen allergie-claims.",
+  "verzoek": "FA-GFKNQ8",
+  "titel": "Vanillecupcakes met mascarponeroom en bosfruit",
+  "ondertitel": "Een variatie op je Basis Vanille Muffins: luchtige cupcakes met een romige toef en vers bosfruit — voor 12 stuks, in ca. 1 uur",
+  "tags": [
+    "cupcakes",
+    "vanille",
+    "bosfruit",
+    "mascarpone",
+    "frambozen",
+    "bramen",
+    "feestelijk",
+    "variatie"
+  ],
+  "ingredienten": [
+    "Cupcakes: 250 g bloem",
+    "Cupcakes: 150 g kristalsuiker",
+    "Cupcakes: 2 tl bakpoeder",
+    "Cupcakes: 1 snufje zout",
+    "Cupcakes: 2 eieren (M), op kamertemperatuur",
+    "Cupcakes: 120 ml zonnebloemolie",
+    "Cupcakes: 180 ml melk, op kamertemperatuur",
+    "Cupcakes: 1 tl vanille-extract",
+    "Roomtopping: 250 g mascarpone, koud",
+    "Roomtopping: 200 ml slagroom, koud",
+    "Roomtopping: 50 g poedersuiker",
+    "Roomtopping: 1 tl vanille-extract (of het merg van ½ vanillestokje)",
+    "Fruit: 125 g frambozen",
+    "Fruit: 125 g bramen",
+    "Fruit: 75 g blauwe bessen",
+    "Afwerking: een paar blaadjes munt (optioneel)"
+  ],
+  "benodigdheden": [
+    "Muffinvorm voor 12 stuks",
+    "12 papieren cupcakevormpjes",
+    "2 mengkommen",
+    "Garde en mixer",
+    "Ijslepel",
+    "Spuitzak met grote ronde of stervormige spuitmond",
+    "Rooster om af te koelen",
+    "Keukenpapier"
+  ],
+  "fases": [
+    {
+      "naam": "BESLAG",
+      "doel": "een glad, luchtig vanillebeslag dat net genoeg geroerd is.",
+      "stappen": [
+        {
+          "werkwoord": "Verwarm",
+          "beschrijving": "Verwarm de oven voor op 180 °C (hetelucht 160 °C) en zet de papieren vormpjes in de muffinvorm.",
+          "type": "Bubbly Tip",
+          "tip": "Zet alles wat uit de koelkast komt (eieren, melk) een half uur van tevoren op het aanrecht."
+        },
+        {
+          "werkwoord": "Zeef",
+          "beschrijving": "Zeef bloem, suiker, bakpoeder en zout samen in een kom. Klop in een tweede kom de eieren, olie, melk en vanille door elkaar.",
+          "type": "Bubbly Tip",
+          "tip": "Zeven geeft extra lucht en geen klontjes bakpoeder in je hap."
+        },
+        {
+          "werkwoord": "Roer",
+          "beschrijving": "Giet het natte mengsel bij het droge en roer kort met een garde, tot je geen droge bloem meer ziet.",
+          "type": "Chaos Alert",
+          "tip": "Niet doorroeren! Een paar kleine klontjes is prima. Te lang roeren maakt ze taai en vol tunnels."
+        }
+      ]
+    },
+    {
+      "naam": "BAKKEN",
+      "doel": "goudgele cupcakes met een vrij vlak bolletje, perfect voor een toef room.",
+      "stappen": [
+        {
+          "werkwoord": "Vul",
+          "beschrijving": "Vul de vormpjes met een ijslepel voor ongeveer tweederde. Zo krijg je mooie, even grote cupcakes.",
+          "type": "Chaos Alert",
+          "tip": "Te vol = paddenstoelen die over de rand lopen. Dan past er geen room meer bovenop."
+        },
+        {
+          "werkwoord": "Bak",
+          "beschrijving": "Bak ze 18 tot 20 minuten, tot ze lichtgoud zijn en een prikker er schoon uitkomt.",
+          "type": "Bubbly Tip",
+          "tip": "Kijk vanaf minuut 17 al even. Ovens verschillen, en een uitgedroogde cupcake red je niet meer."
+        },
+        {
+          "werkwoord": "Koel",
+          "beschrijving": "Laat ze 5 minuten in de vorm rusten en daarna helemaal afkoelen op een rooster.",
+          "type": "Chaos Alert",
+          "tip": "Room op een lauwe cupcake smelt en glijdt eraf. Echt geduld hebben, ook al ruikt het heerlijk."
+        }
+      ]
+    },
+    {
+      "naam": "TOPPEN",
+      "doel": "een stevige, romige toef met een kroontje van vers bosfruit.",
+      "stappen": [
+        {
+          "werkwoord": "Klop",
+          "beschrijving": "Klop de koude mascarpone, slagroom, poedersuiker en vanille op middelhoge stand tot een stevige, gladde room.",
+          "type": "Chaos Alert",
+          "tip": "Stop zodra er pieken blijven staan. Doorkloppen maakt het korrelig, en dan ben je zo op weg naar boter."
+        },
+        {
+          "werkwoord": "Spuit",
+          "beschrijving": "Doe de room in de spuitzak en spuit een flinke toef op elke afgekoelde cupcake.",
+          "type": "Bubbly Tip",
+          "tip": "Geen spuitzak? Een stevig diepvrieszakje met een hoekje eraf werkt ook. Of strijk een bolletje met een lepel."
+        },
+        {
+          "werkwoord": "Versier",
+          "beschrijving": "Dep het fruit droog met keukenpapier en leg op elke toef een framboos, een braam en een paar blauwe bessen. Eventueel een blaadje munt erbij.",
+          "type": "Bubbly Tip",
+          "tip": "Droog fruit blijft mooi liggen. Nat fruit laat roze straatjes door je witte room lopen."
+        }
+      ]
+    }
+  ],
+  "bewaren": "Zonder topping blijven de cupcakes 2 dagen lekker in een goed afgesloten trommel. Met room en fruit erop het liefst dezelfde dag eten en tot die tijd koel bewaren in de koelkast. Haal ze een kwartiertje van tevoren eruit, dan smaakt de room voller.",
+  "variaties": [
+    "Citroen: rasp de schil van 1 citroen door het beslag en de room",
+    "Verrassingshart: steek een gaatje in elke cupcake en vul het met een theelepel frambozenjam",
+    "Witte chocolade: spatel 75 g stukjes witte chocolade door het beslag",
+    "Kerst: leg er rode bessen en een sterretje van poedersuiker op",
+    "Aardbei: vervang het bosfruit door gehalveerde aardbeien"
+  ],
+  "bekentenis": "Wist je dat cupcakes hun naam waarschijnlijk danken aan de kopjes waarin ze vroeger gebakken werden? Ook de ingrediënten werden met kopjes afgemeten. Mijn eigen Proud Disaster: ik was zo ongeduldig dat ik de room op nog warme cupcakes spoot. Binnen een minuut gleden alle toefjes er als kleine lawines af. De frambozen surften mee. Sindsdien wacht ik echt tot ze koud zijn.",
+  "mantra": "Kort roeren, koud toppen, droog fruit.",
+  "bron": [
+    "BRON: eigen Basis Vanille Muffins (bubblybakery.nl) als basis, aangevuld met een klassieke mascarpone-slagroomtopping, in eigen woorden",
+    "FA-GFKNQ8 (fien-v15-19) — hoeveelheden en tijden zijn richting; ovens verschillen."
+  ],
+  "pakket": {
+    "pakketVersie": 1,
+    "status": "concept",
+    "post": {
+      "eersteZin": "Zes cupcakes in een vitrine, en ik kon mijn ogen er niet vanaf houden. 🫐",
+      "caption": "Zes cupcakes in een vitrine, en ik kon mijn ogen er niet vanaf houden. 🫐\n\nVanille, een romige toef en een kroontje van vers bosfruit.\n\nDus ik bakte ze zelf. Op basis van mijn vanillemuffins.\n\nDe room is mascarpone met slagroom. Zacht, romig en niet te zoet.\n\nEerlijk is eerlijk: de eerste keer spoot ik room op warme cupcakes.\n\nAlles gleed eraf. De frambozen surften mee. Proud Disaster™. 💛\n\nKort roeren, koud toppen, droog fruit.\n\nEn jij: team framboos, braam of blauwe bes? Vertel het me hieronder! 👇\n\nWil je het recept? Zet 'RECEPT' in de reacties. 💌",
+      "fotoIdee": "Carrousel: 1) je eigen vitrinefoto als inspiratie, 2) een toef room spuiten, 3) zes zelfgebakken cupcakes met bosfruit van bovenaf.",
+      "altTekst": "Zes vanillecupcakes met een witte roomtoef, elk met een framboos, een braam en blauwe bessen erop."
+    },
+    "story": [
+      {
+        "frame": 1,
+        "tekst": "Deze zag ik in de vitrine… 😍",
+        "beeld": "Je eigen foto van de cupcakes in de vitrine.",
+        "sticker": "emoji-slider",
+        "stickerTekst": "Hoe blij word jij hiervan?"
+      },
+      {
+        "frame": 2,
+        "tekst": "Dus thuis: vanillebeslag, kort roeren!",
+        "beeld": "Korte clip: nat bij droog gieten en een paar keer roeren met de garde.",
+        "sticker": "geen"
+      },
+      {
+        "frame": 3,
+        "tekst": "Eerst helemaal afkoelen… echt waar 😅",
+        "beeld": "Cupcakes op het rooster, jij die er ongeduldig naar kijkt.",
+        "sticker": "quiz",
+        "stickerTekst": "Wat gebeurt er met room op warme cupcakes?"
+      },
+      {
+        "frame": 4,
+        "tekst": "Toef erop, fruitje erop 🫐",
+        "beeld": "Close-up: room spuiten en een framboos en braam erop leggen.",
+        "sticker": "poll",
+        "stickerTekst": "Framboos of braam?"
+      },
+      {
+        "frame": 5,
+        "tekst": "Wil jij dit recept? 👇",
+        "beeld": "De zes cupcakes van bovenaf op een mooie plek.",
+        "sticker": "vraag",
+        "stickerTekst": "Typ 'ja' en ik deel het!"
+      }
+    ],
+    "hashtags": [
+      "#ProudDisaster",
+      "#bubblybakery",
+      "#cupcakes",
+      "#bosfruit",
+      "#thuisbakken",
+      "#zelfgebakken",
+      "#vanillecupcakes",
+      "#bakkenmetfruit",
+      "#cupcakelove",
+      "#homebaking",
+      "#berries"
+    ],
+    "boodschappen": [
+      {
+        "afdeling": "Groente & fruit",
+        "items": [
+          "Frambozen (125 g)",
+          "Bramen (125 g)",
+          "Blauwe bessen (75 g)",
+          "Verse munt (optioneel)"
+        ]
+      },
+      {
+        "afdeling": "Brood & bakken",
+        "items": [
+          "Bloem (250 g)",
+          "Kristalsuiker (150 g)",
+          "Poedersuiker (50 g)",
+          "Bakpoeder (2 tl)",
+          "Vanille-extract (2 tl)",
+          "Papieren cupcakevormpjes (12)"
+        ]
+      },
+      {
+        "afdeling": "Zuivel & eieren",
+        "items": [
+          "Eieren (2, maat M)",
+          "Melk (180 ml)",
+          "Mascarpone (250 g)",
+          "Slagroom (200 ml)"
+        ]
+      },
+      {
+        "afdeling": "Houdbaar & potten",
+        "items": [
+          "Zonnebloemolie (120 ml)"
+        ]
+      },
+      {
+        "afdeling": "Al in huis?",
+        "items": [
+          "Zout (snufje)",
+          "Keukenpapier",
+          "Diepvrieszakje als spuitzak"
+        ]
+      }
+    ],
+    "tip": "Maak de foto bij daglicht vlak na het versieren. Dan staat de room nog strak en glanst het fruit."
+  }
+}
