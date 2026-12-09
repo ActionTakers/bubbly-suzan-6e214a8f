@@ -1,0 +1,226 @@
+{
+  "fienrecept": 1,
+  "_uitleg": "Fien AI uitwerking FA-GFLKHL Havermoutkoekjes met rozijnen. Verzoek bevatte alleen een inspiratiefoto (zonder tekst) van oatmeal raisin cookies. Nieuw recept (staat nog niet in Alles wat je al hebt; wel verwant aan Havermout Honing Traybake). Bubbly 3×3: zachte, taaie havermoutkoekjes met geweekte rozijnen en kaneel. Geen prijzen, geen allergie-claims.",
+  "verzoek": "FA-GFLKHL",
+  "titel": "Havermoutkoekjes met rozijnen",
+  "ondertitel": "Zachte, taaie oatmeal raisin cookies met kaneel — voor ± 16 koekjes, in ca. 45 minuten",
+  "tags": [
+    "havermout",
+    "rozijnen",
+    "oatmeal raisin",
+    "koekjes",
+    "cookies",
+    "kaneel",
+    "koffiekoekjes"
+  ],
+  "ingredienten": [
+    "Rozijnen: 100 g rozijnen",
+    "Rozijnen: warm water om te wellen",
+    "Deeg: 115 g zachte roomboter",
+    "Deeg: 100 g lichtbruine basterdsuiker",
+    "Deeg: 50 g kristalsuiker",
+    "Deeg: 1 ei (op kamertemperatuur)",
+    "Deeg: 1 tl vanille-extract",
+    "Deeg: 120 g bloem",
+    "Deeg: ½ tl baking soda",
+    "Deeg: 1 tl kaneel",
+    "Deeg: 1 snufje zout",
+    "Deeg: 150 g havermout (grove vlokken)"
+  ],
+  "benodigdheden": [
+    "Mengkom + kommetje",
+    "Mixer of garde",
+    "Weegschaal + maatlepels",
+    "Spatel",
+    "2 bakplaten + bakpapier",
+    "IJsschep of 2 eetlepels",
+    "Rooster om af te koelen"
+  ],
+  "fases": [
+    {
+      "naam": "WELLEN & ROMEN",
+      "doel": "sappige rozijnen en een luchtig, romig botermengsel.",
+      "stappen": [
+        {
+          "werkwoord": "Wel",
+          "beschrijving": "Zet de rozijnen 10 minuten onder in warm water. Giet ze af en dep ze goed droog met keukenpapier.",
+          "type": "Bubbly Tip",
+          "tip": "Gewelde rozijnen blijven zacht en sappig. Droge rozijnen trekken vocht uit je deeg en worden in de oven hard."
+        },
+        {
+          "werkwoord": "Klop",
+          "beschrijving": "Klop de zachte boter met de basterdsuiker en kristalsuiker 2–3 minuten tot een licht, romig mengsel.",
+          "type": "Chaos Alert",
+          "tip": "Boter rechtstreeks uit de koelkast? Dan wordt het klonterig. Laat hem eerst een half uurtje op het aanrecht staan."
+        },
+        {
+          "werkwoord": "Roer",
+          "beschrijving": "Klop het ei en de vanille-extract erdoor tot alles net glad is.",
+          "type": "Bubbly Tip",
+          "tip": "Een ei op kamertemperatuur mengt veel makkelijker. Leg hem gewoon samen met de boter klaar."
+        }
+      ]
+    },
+    {
+      "naam": "MENGEN & SCHEPPEN",
+      "doel": "een stevig, plakkerig deeg vol havermout en rozijnen.",
+      "stappen": [
+        {
+          "werkwoord": "Meng",
+          "beschrijving": "Meng in een andere kom de bloem, baking soda, kaneel en het zout. Spatel dit kort door het botermengsel.",
+          "type": "Chaos Alert",
+          "tip": "Niet te lang mixen zodra de bloem erin zit. Dan worden je koekjes taai in de verkeerde zin."
+        },
+        {
+          "werkwoord": "Spatel",
+          "beschrijving": "Spatel de havermout en de rozijnen erdoor. Zet het deeg 30 minuten in de koelkast.",
+          "type": "Bubbly Tip",
+          "tip": "Even koelen laat de havermout vocht opnemen. Je koekjes lopen dan minder uit en worden lekker dik."
+        },
+        {
+          "werkwoord": "Schep",
+          "beschrijving": "Verwarm de oven voor op 175 °C (hetelucht 160 °C). Schep bolletjes deeg van ongeveer 2 eetlepels op de bakplaten, met flink wat ruimte ertussen.",
+          "type": "Bubbly Tip",
+          "tip": "Een ijsschep geeft koekjes van precies dezelfde grootte. Dan zijn ze ook allemaal tegelijk klaar."
+        }
+      ]
+    },
+    {
+      "naam": "BAKKEN & AFKOELEN",
+      "doel": "goudbruine randjes met een zacht, taai midden.",
+      "stappen": [
+        {
+          "werkwoord": "Druk",
+          "beschrijving": "Druk elk bolletje met je hand iets plat, tot ongeveer 1,5 cm dik. Druk losse rozijnen aan de buitenkant licht in.",
+          "type": "Chaos Alert",
+          "tip": "Rozijnen die bovenop liggen verbranden snel. Duw ze een stukje het deeg in."
+        },
+        {
+          "werkwoord": "Bak",
+          "beschrijving": "Bak de koekjes 10–12 minuten in het midden van de oven, tot de randjes goudbruin zijn en het midden nog zacht oogt.",
+          "type": "Chaos Alert",
+          "tip": "Ze lijken nog niet gaar, maar haal ze er toch uit. Ze bakken op de warme plaat nog even door."
+        },
+        {
+          "werkwoord": "Koel",
+          "beschrijving": "Laat de koekjes 5 minuten op de bakplaat rusten en leg ze daarna op een rooster om helemaal af te koelen.",
+          "type": "Bubbly Tip",
+          "tip": "Direct verplaatsen laat ze breken. Na 5 minuten zijn ze stevig genoeg om op te tillen."
+        }
+      ]
+    }
+  ],
+  "bewaren": "Helemaal afgekoeld in een goed afgesloten trommel: zo blijven ze ongeveer 4 dagen zacht. Leg er een stukje brood bij, dan blijven ze nog langer smeuïg. Deegbolletjes kun je ook invriezen en later zo uit de vriezer bakken (paar minuten langer).",
+  "variaties": [
+    "Cranberry: vervang de rozijnen door gedroogde cranberry's",
+    "Choco: vervang de helft van de rozijnen door stukjes pure chocolade",
+    "Noten: voeg 50 g grof gehakte walnoten of pecannoten toe",
+    "Winters: doe er een snufje gemberpoeder en nootmuskaat bij",
+    "Mini: maak kleine bolletjes van 1 eetlepel en bak ze 8–9 minuten"
+  ],
+  "bekentenis": "Wist je dat havermoutkoekjes familie zijn van de Schotse haverkoek, die eeuwen geleden al op een hete plaat werd gebakken? Rond 1900 doken de eerste versies met rozijnen op in Amerikaanse kookboeken, en sindsdien horen ze bij de koffie. Mijn eerste plaat liep trouwens uit tot één grote havermoutpannenkoek. Proud Disaster™: ik sneed hem in repen, en het werden de lekkerste koekrepen ooit.",
+  "mantra": "Wellen, koelen, op tijd eruit. Zacht in het midden is precies goed.",
+  "bron": [
+    "BRON: klassieke oatmeal raisin cookie-basis (roomboter, bruine suiker, ei, bloem, baking soda, kaneel, havermout, rozijnen)",
+    "FA-GFLKHL (fien-v15-19) — hoeveelheden en tijden zijn richting; ovens verschillen."
+  ],
+  "pakket": {
+    "pakketVersie": 1,
+    "status": "concept",
+    "post": {
+      "eersteZin": "Zacht in het midden, knapperig aan de rand. Havermoutkoekjes met rozijnen! 🍪",
+      "caption": "Zacht in het midden, knapperig aan de rand. Havermoutkoekjes met rozijnen! 🍪\n\nHavermout, bruine suiker, een snufje kaneel en sappige rozijnen.\n\nDe rozijnen eerst even wellen. Dat is mijn geheimpje.\n\nEerlijk is eerlijk: mijn eerste plaat liep uit tot één grote pannenkoek. Proud Disaster™. 💛\n\nIk sneed hem in repen. Ze waren zó lekker.\n\nWellen, koelen, op tijd eruit.\n\nEn jij: team rozijnen of team chocolade? Vertel het me hieronder! 👇\n\nWil je het recept? Zet 'RECEPT' in de reacties. 💌",
+      "fotoIdee": "Carrousel: 1) een stapeltje havermoutkoekjes op een mooie plek, 2) een koekje doormidden gebroken met het zachte midden en de rozijnen, 3) de bakplaat net uit de oven.",
+      "altTekst": "Een stapel goudbruine havermoutkoekjes met rozijnen, één koekje doormidden gebroken."
+    },
+    "story": [
+      {
+        "frame": 1,
+        "tekst": "Kijk wat ik zag… dit wil ik zelf bakken! 🍪",
+        "beeld": "Haar eigen inspiratiefoto van de havermoutkoekjes met rozijnen.",
+        "sticker": "emoji-slider",
+        "stickerTekst": "Hoe dol ben jij op havermoutkoekjes?"
+      },
+      {
+        "frame": 2,
+        "tekst": "Eerst de rozijnen even wellen in warm water",
+        "beeld": "Een kommetje rozijnen in warm water op het aanrecht.",
+        "sticker": "geen"
+      },
+      {
+        "frame": 3,
+        "tekst": "Havermout en rozijnen erdoor. Wat een heerlijk deeg!",
+        "beeld": "Spatel die havermout en rozijnen door het deeg vouwt.",
+        "sticker": "poll",
+        "stickerTekst": "Rozijnen of chocolade?"
+      },
+      {
+        "frame": 4,
+        "tekst": "Op tijd eruit: zacht midden, goudbruine rand",
+        "beeld": "De bakplaat net uit de oven, close-up van de randjes.",
+        "sticker": "vraag",
+        "stickerTekst": "Wat is jouw favoriete koekje bij de koffie?"
+      },
+      {
+        "frame": 5,
+        "tekst": "Wil je het recept? Reageer op de post! 💌",
+        "beeld": "Een koekje dat doormidden breekt naast een kop koffie.",
+        "sticker": "geen"
+      }
+    ],
+    "hashtags": [
+      "#ProudDisaster",
+      "#bubblybakery",
+      "#havermoutkoekjes",
+      "#koekjesbakken",
+      "#zelfbakken",
+      "#rozijnen",
+      "#havermout",
+      "#thuisbakken",
+      "#oatmealraisincookies",
+      "#homebaking",
+      "#cookies"
+    ],
+    "boodschappen": [
+      {
+        "afdeling": "Brood & bakken",
+        "items": [
+          "120 g bloem",
+          "100 g lichtbruine basterdsuiker",
+          "50 g kristalsuiker",
+          "½ tl baking soda",
+          "150 g havermout (grove vlokken)"
+        ]
+      },
+      {
+        "afdeling": "Zuivel & eieren",
+        "items": [
+          "115 g roomboter",
+          "1 ei"
+        ]
+      },
+      {
+        "afdeling": "Noten & gedroogd fruit",
+        "items": [
+          "100 g rozijnen"
+        ]
+      },
+      {
+        "afdeling": "Kruiden & specerijen",
+        "items": [
+          "1 tl kaneel",
+          "1 tl vanille-extract"
+        ]
+      },
+      {
+        "afdeling": "Al in huis?",
+        "items": [
+          "Zout",
+          "Bakpapier",
+          "Keukenpapier"
+        ]
+      }
+    ],
+    "tip": "Breek een koekje voor de camera doormidden. Dat zachte midden met rozijnen laat meteen zien hoe lekker ze zijn."
+  }
+}
