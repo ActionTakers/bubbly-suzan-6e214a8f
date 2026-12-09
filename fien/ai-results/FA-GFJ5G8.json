@@ -1,0 +1,227 @@
+{
+  "fienrecept": 1,
+  "_uitleg": "Fien AI uitwerking Berry Chantilly. Alleen een foto (geen tekst): vitrine met witte chantilly-taarten en cupcakes vol aardbei, framboos, braam en blauwe bes. Gekozen voor de taart (hoofdonderwerp). Nieuw recept: er is wel Aardbeienslagroom (vulling) en Berry Yoghurt Traybake, maar nog geen bessen-chantillytaart. Deze chantilly is anders: mascarpone + roomkaas, zonder gelatine, met verse bessen. Bubbly 3×3. Geen prijzen, geen allergie-claims.",
+  "verzoek": "FA-GFJ5G8",
+  "titel": "Berry Chantilly Taart",
+  "ondertitel": "Luchtige vanillebiscuit, wolkjes mascarpone-chantilly en een berg verse bessen — voor een taart van 20 cm (± 10 stukken), in ca. 1,5 uur + opstijven",
+  "tags": [
+    "berry chantilly",
+    "taart",
+    "chantilly",
+    "mascarpone",
+    "bessen",
+    "slagroomtaart",
+    "vanillebiscuit",
+    "feesttaart"
+  ],
+  "ingredienten": [
+    "Biscuit: 4 eieren, op kamertemperatuur",
+    "Biscuit: 120 g kristalsuiker",
+    "Biscuit: 120 g bloem",
+    "Biscuit: 1 tl vanille-extract",
+    "Biscuit: 30 g roomboter, gesmolten en iets afgekoeld",
+    "Biscuit: 1 snufje zout",
+    "Siroop: 50 ml water",
+    "Siroop: 2 el kristalsuiker",
+    "Chantilly: 250 g mascarpone, koud",
+    "Chantilly: 100 g roomkaas (naturel), koud",
+    "Chantilly: 75 g poedersuiker",
+    "Chantilly: 1 tl vanille-extract (of het merg van ½ vanillestokje)",
+    "Chantilly: 400 ml slagroom, koelkastkoud",
+    "Bessen: 500 g gemengde bessen (aardbeien, frambozen, bramen, blauwe bessen)"
+  ],
+  "benodigdheden": [
+    "Springvorm van 20 cm + bakpapier",
+    "Mixer + 2 grote kommen",
+    "Weegschaal + maatlepels",
+    "Zeef en spatel",
+    "Klein steelpannetje",
+    "Lang gekarteld mes",
+    "Paletmes of taartschraper",
+    "Taartplateau of grote platte schaal",
+    "Keukenpapier om de bessen te drogen"
+  ],
+  "fases": [
+    {
+      "naam": "BISCUIT BAKKEN",
+      "doel": "een luchtige, goudgele vanillebiscuit die helemaal is afgekoeld.",
+      "stappen": [
+        {
+          "werkwoord": "Verwarm",
+          "beschrijving": "Verwarm de oven voor op 175 °C (hetelucht 160 °C). Bekleed alleen de bodem van de springvorm met bakpapier, de rand niet invetten.",
+          "type": "Bubbly Tip",
+          "tip": "Een biscuit klimt omhoog langs de rand. Op een vette rand glijdt hij terug en zakt hij in."
+        },
+        {
+          "werkwoord": "Klop",
+          "beschrijving": "Klop de eieren met de suiker, vanille en het zout 8 tot 10 minuten tot een dik, bleek schuim. Zeef de bloem erboven en spatel hem er in drie keer luchtig door.",
+          "type": "Chaos Alert",
+          "tip": "Klaar is als het schuim een lint vormt dat even blijft liggen. Te kort geklopt = platte pannenkoek-biscuit."
+        },
+        {
+          "werkwoord": "Bak",
+          "beschrijving": "Spatel de gesmolten boter erdoor, giet het beslag in de vorm en bak 25 tot 30 minuten tot de bovenkant terugveert. Laat hem helemaal afkoelen.",
+          "type": "Bubbly Tip",
+          "tip": "Bak de biscuit gerust een dag van tevoren. Goed ingepakt snijdt hij de volgende dag zelfs mooier."
+        }
+      ]
+    },
+    {
+      "naam": "CHANTILLY KLOPPEN",
+      "doel": "een stevige, romige chantilly en droge bessen die klaarliggen.",
+      "stappen": [
+        {
+          "werkwoord": "Kook",
+          "beschrijving": "Breng het water met de suiker kort aan de kook tot de suiker is opgelost. Laat de siroop afkoelen.",
+          "type": "Bubbly Tip",
+          "tip": "Een scheutje vanille of een reepje citroenschil in de siroop geeft elke laag een extra zomers randje."
+        },
+        {
+          "werkwoord": "Roer",
+          "beschrijving": "Klop de koude mascarpone, roomkaas, poedersuiker en vanille op lage stand glad. Giet de koude slagroom erbij en klop op middelhoge stand tot hij stevige pieken houdt.",
+          "type": "Chaos Alert",
+          "tip": "Stop zodra de pieken blijven staan. Nog één minuut doorkloppen en je chantilly wordt korrelig, bijna boter."
+        },
+        {
+          "werkwoord": "Was",
+          "beschrijving": "Spoel de bessen voorzichtig af en dep ze heel goed droog. Halveer de aardbeien en houd de mooiste bessen apart voor bovenop.",
+          "type": "Bubbly Tip",
+          "tip": "Natte bessen laten druppels in je room lopen. Laat ze even op keukenpapier liggen, droog is mooi."
+        }
+      ]
+    },
+    {
+      "naam": "OPBOUWEN & VERSIEREN",
+      "doel": "een witte wolkentaart met een kroon van glanzende bessen.",
+      "stappen": [
+        {
+          "werkwoord": "Snijd",
+          "beschrijving": "Snijd de biscuit met een gekarteld mes horizontaal in twee lagen. Leg de onderste laag op het plateau en bestrijk hem met de helft van de siroop.",
+          "type": "Bubbly Tip",
+          "tip": "Steek rondom tandenstokers op halve hoogte als hulplijn. Zo snijd je recht, ook als je nog nooit taart sneed."
+        },
+        {
+          "werkwoord": "Vul",
+          "beschrijving": "Smeer een dikke laag chantilly op de bodem en verdeel er een handvol bessen over. Druk ze licht aan, smeer er wat room over en leg de tweede laag erop. Besprenkel met de rest van de siroop.",
+          "type": "Chaos Alert",
+          "tip": "Houd 1 cm vrij langs de rand. Anders duwen de bessen er aan de zijkant uit en krijg je een paarse lekkage."
+        },
+        {
+          "werkwoord": "Versier",
+          "beschrijving": "Smeer de taart rondom en bovenop in met de rest van de chantilly en trek met een paletmes golfjes langs de zijkant. Stapel de bessen als kroon bovenop en zet de taart minstens 1 uur in de koelkast.",
+          "type": "Bubbly Tip",
+          "tip": "Smeer eerst een dun laagje als kruimellaag en zet hem 15 minuten koud. Daarna blijft je tweede laag spierwit."
+        }
+      ]
+    }
+  ],
+  "bewaren": "Afgedekt in de koelkast. Hij is het lekkerst op de dag zelf of de dag erna, dan zijn de bessen nog fris en de room luchtig. Haal hem 15 minuten voor het aansnijden uit de koelkast.",
+  "variaties": [
+    "Cupcakes: bak het beslag in 12 cupcakevormpjes (± 18 minuten) en spuit er een toef chantilly met bessen op",
+    "Citroen: rasp de schil van 1 citroen door de chantilly",
+    "Rood fruit: gebruik alleen aardbeien en frambozen voor een roze kroon",
+    "Winter: vervang de bessen door diepvries-bosvruchten, kort opgewarmd en afgekoeld als compote in het midden",
+    "Rolletje: bak het beslag dun op een bakplaat en rol het op met chantilly en bessen"
+  ],
+  "bekentenis": "Wist je dat crème chantilly vernoemd is naar het Franse kasteel Chantilly? Daar werden in de zeventiende eeuw de meest uitbundige feestmaaltijden gegeven. Wie de room echt bedacht, weet niemand zeker, maar de naam bleef hangen. Mijn eigen Proud Disaster: ik vond mijn chantilly nooit stevig genoeg en bleef maar doorkloppen. Opeens zat er zoete boter in mijn kom. Ik heb er die middag gewoon scones bij gebakken.",
+  "mantra": "Alles koud, rustig kloppen, en stoppen zodra hij pieken houdt.",
+  "bron": [
+    "BRON: klassieke Amerikaanse berry chantilly cake (vanillebiscuit, mascarpone-chantilly, verse bessen), in eigen woorden",
+    "Hoeveelheden en tijden zijn richting; ovens verschillen."
+  ],
+  "pakket": {
+    "pakketVersie": 1,
+    "status": "concept",
+    "post": {
+      "eersteZin": "Wit als een wolk, bomvol bessen. Deze taart wilde ik zó graag zelf maken. 🍓",
+      "caption": "Wit als een wolk, bomvol bessen. Deze taart wilde ik zó graag zelf maken. 🍓\n\nBerry Chantilly Taart. Luchtige vanillebiscuit, romige chantilly en een kroon van bessen.\n\nHet geheim zit in de room. Mascarpone, slagroom en een vleugje vanille.\n\nEerlijk is eerlijk: ik klopte ooit door tot er boter in mijn kom zat. Proud Disaster™. 💛\n\nDus nu mijn mantra: alles koud, rustig kloppen, en stoppen zodra hij pieken houdt.\n\nEn jij: ga je voor aardbeien, frambozen of álle bessen tegelijk? Vertel het me hieronder! 👇\n\nWil je het recept? Zet 'RECEPT' in de reacties. 💌",
+      "fotoIdee": "Carrousel: 1) jouw inspiratiefoto, 2) chantilly met stevige pieken op de garde, 3) de taart met bessenkroon, 4) een aangesneden punt met de bessenlaag.",
+      "altTekst": "Een witte slagroomtaart met golfjes langs de zijkant en bovenop een kroon van aardbeien, frambozen, bramen en blauwe bessen."
+    },
+    "story": [
+      {
+        "frame": 1,
+        "tekst": "Kijk eens wat ik tegenkwam… 😍",
+        "beeld": "Je eigen inspiratiefoto van de witte bessentaarten.",
+        "sticker": "emoji-slider",
+        "stickerTekst": "Hoe graag wil jij hier een punt van?"
+      },
+      {
+        "frame": 2,
+        "tekst": "Dus ik ging thuis zelf aan de slag",
+        "beeld": "Korte clip: eieren en suiker kloppen tot dik, bleek schuim.",
+        "sticker": "geen"
+      },
+      {
+        "frame": 3,
+        "tekst": "Stoppen zodra hij pieken houdt! ☁️",
+        "beeld": "Close-up: de garde omhoog met stevige pieken chantilly.",
+        "sticker": "poll",
+        "stickerTekst": "Heb jij ooit per ongeluk boter geklopt? Ja / Nee"
+      },
+      {
+        "frame": 4,
+        "tekst": "En dan: bessen, bessen, bessen 🫐🍓",
+        "beeld": "Bovenaanzicht: je stapelt de bessen als kroon op de witte taart.",
+        "sticker": "geen"
+      },
+      {
+        "frame": 5,
+        "tekst": "Wil jij dit recept? 👇",
+        "beeld": "Aansnijden: de eerste punt met de bessenlaag in het midden.",
+        "sticker": "vraag",
+        "stickerTekst": "Typ 'ja' en ik deel het!"
+      }
+    ],
+    "hashtags": [
+      "#ProudDisaster",
+      "#bubblybakery",
+      "#slagroomtaart",
+      "#bessentaart",
+      "#taartbakken",
+      "#thuisbakken",
+      "#zelfgebakken",
+      "#chantilly",
+      "#berrychantillycake",
+      "#homebaking",
+      "#cakedecorating"
+    ],
+    "boodschappen": [
+      {
+        "afdeling": "Groente & fruit",
+        "items": [
+          "Aardbeien, frambozen, bramen en blauwe bessen (samen 500 g)"
+        ]
+      },
+      {
+        "afdeling": "Zuivel & eieren",
+        "items": [
+          "Eieren (4)",
+          "Mascarpone (250 g)",
+          "Roomkaas naturel (100 g)",
+          "Slagroom (400 ml)",
+          "Roomboter (30 g)"
+        ]
+      },
+      {
+        "afdeling": "Brood & bakken",
+        "items": [
+          "Kristalsuiker (120 g + 2 el)",
+          "Bloem (120 g)",
+          "Poedersuiker (75 g)",
+          "Vanille-extract (2 tl), of een vanillestokje"
+        ]
+      },
+      {
+        "afdeling": "Al in huis?",
+        "items": [
+          "Zout (snufje)",
+          "Water (50 ml)",
+          "Bakpapier",
+          "Keukenpapier"
+        ]
+      }
+    ],
+    "tip": "Bak de biscuit de avond ervoor. Dan is opbouwen en filmen de volgende dag een feestje."
+  }
+}
