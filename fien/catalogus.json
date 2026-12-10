@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-05T10:57:24Z",
+ "gemaakt": "2026-12-10T17:00:57Z",
  "recepten": [
   {
    "naam": "Aardbeienslagroom",
@@ -50,6 +50,13 @@
     "site"
    ],
    "site": "https://bubblybakery.nl/recepten/vanille-muffins/"
+  },
+  {
+   "naam": "Berry Chantilly Taart",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-GFJ5G8"
   },
   {
    "naam": "Berry Yoghurt Traybake",
@@ -194,6 +201,13 @@
    "site": "https://bubblybakery.nl/recepten/oat-honey-breakfast-traybake/"
   },
   {
+   "naam": "Havermoutkoekjes met rozijnen",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-GFLKHL"
+  },
+  {
    "naam": "Japanse cheesecake",
    "waar": [
     "app"
@@ -230,6 +244,13 @@
    "site": "https://bubblybakery.nl/recepten/kaneelkoeken/"
   },
   {
+   "naam": "Kersenpie met roosterdeksel",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-GL35JW"
+  },
+  {
    "naam": "Kerstkransjes",
    "waar": [
     "app"
@@ -255,6 +276,13 @@
     "app"
    ],
    "app": "FA-9BW481"
+  },
+  {
+   "naam": "Knapperige Parmezaan-crisps",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-GFL731"
   },
   {
    "naam": "Kokosbollen",
@@ -456,6 +484,13 @@
     "app"
    ],
    "app": "FA-0USNAY"
+  },
+  {
+   "naam": "Vanillecupcakes met mascarponeroom en bosfruit",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-GFKNQ8"
   },
   {
    "naam": "Wortelcake",
