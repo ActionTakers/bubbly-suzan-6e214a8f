@@ -1,0 +1,217 @@
+{
+  "fienrecept": 1,
+  "_uitleg": "Fien AI uitwerking FA-QQ2Q27 Spritsen. Tekstwens: 'Heb je een recept van spritzen voor mij'. Spritzen is de Duitse naam; in Nederland heten ze spritsen. Nieuw recept (staat nog niet in Alles wat je al hebt). Klassieke Hollandse boterkoekjes uit de spuitzak, met optionele chocoladerand. Bubbly 3×3. Geen prijzen, geen allergie-claims.",
+  "verzoek": "FA-QQ2Q27",
+  "titel": "Spritsen",
+  "ondertitel": "Klassieke Hollandse boterkoekjes uit de spuitzak, bros en vol vanille, met een chocoladerand als je wilt. Voor ± 30 koekjes, in ca. 1 uur inclusief koeltijd",
+  "tags": [
+    "spritsen",
+    "spritsjes",
+    "spritzen",
+    "koekjes",
+    "boterkoekjes",
+    "spuitzak",
+    "Hollands",
+    "klassieker",
+    "kerstkoekjes"
+  ],
+  "ingredienten": [
+    "200 g roomboter op kamertemperatuur (echt zacht)",
+    "100 g poedersuiker",
+    "1 eiwit (maat L), op kamertemperatuur",
+    "1 tl vanille-extract of het merg van ½ vanillestokje",
+    "een snufje zout",
+    "250 g bloem",
+    "Optioneel: 100 g pure chocolade om te dippen",
+    "Optioneel: een handje fijngehakte pistachenoten of hagelslag voor de chocoladerand"
+  ],
+  "benodigdheden": [
+    "Mixer of stevige garde",
+    "Grote kom",
+    "Zeef",
+    "Stevige spuitzak met grote kartelspuitmond (± 10–12 mm, open ster)",
+    "2 bakplaten met bakpapier",
+    "Spatel",
+    "Rooster om af te koelen",
+    "Kommetje en pannetje voor de chocolade (optioneel)"
+  ],
+  "fases": [
+    {
+      "naam": "DEEG MAKEN",
+      "doel": "een zacht, luchtig boterdeeg dat makkelijk door de spuitmond gaat.",
+      "stappen": [
+        {
+          "werkwoord": "Klop",
+          "beschrijving": "Klop de zachte roomboter met de poedersuiker en het snufje zout 3 à 4 minuten tot een bleke, luchtige crème.",
+          "type": "Chaos Alert",
+          "tip": "Koude boter = deeg dat niet door de spuitzak wil. Hij moet zo zacht zijn dat je vinger er zonder moeite in zakt."
+        },
+        {
+          "werkwoord": "Meng",
+          "beschrijving": "Voeg het eiwit en de vanille toe en klop kort door tot alles mooi glad is.",
+          "type": "Bubbly Tip",
+          "tip": "Schift het even? Geen paniek. Een lepel van de bloem erbij en het komt weer samen."
+        },
+        {
+          "werkwoord": "Spatel",
+          "beschrijving": "Zeef de bloem erboven en spatel hem er in twee keer door, net tot je geen witte plekjes meer ziet. Niet langer mengen dan nodig.",
+          "type": "Bubbly Tip",
+          "tip": "Zacht en net-genoeg gemengd deeg geeft brosse spritsen. Lang mengen maakt ze taai."
+        }
+      ]
+    },
+    {
+      "naam": "SPUITEN & BAKKEN",
+      "doel": "mooie ribbels die in de oven netjes in vorm blijven.",
+      "stappen": [
+        {
+          "werkwoord": "Vul",
+          "beschrijving": "Verwarm de oven voor op 180 °C (hetelucht 160 °C). Vul de spuitzak voor de helft met deeg en draai de bovenkant dicht.",
+          "type": "Bubbly Tip",
+          "tip": "Een halfvolle zak spuit veel makkelijker dan een propvolle. Liever twee keer bijvullen."
+        },
+        {
+          "werkwoord": "Spuit",
+          "beschrijving": "Spuit strepen van ± 7 cm, rondjes of S-jes op het bakpapier, met ruimte ertussen. Leg de plaat daarna 15 minuten in de koelkast.",
+          "type": "Chaos Alert",
+          "tip": "Sla je het koelen over, dan smelten je mooie ribbels in de oven weg. Koud de oven in = scherpe randjes."
+        },
+        {
+          "werkwoord": "Bak",
+          "beschrijving": "Bak de spritsen 12 tot 15 minuten tot de randjes net lichtgoud kleuren. Het midden mag nog licht zijn.",
+          "type": "Bubbly Tip",
+          "tip": "Elke oven is anders. Kijk vanaf minuut 10 mee; goudbruine randjes betekent: eruit."
+        }
+      ]
+    },
+    {
+      "naam": "AFKOELEN & AFWERKEN",
+      "doel": "stevige, brosse koekjes, eventueel met een glanzende chocoladerand.",
+      "stappen": [
+        {
+          "werkwoord": "Koel",
+          "beschrijving": "Laat de spritsen 5 minuten op de plaat liggen en schuif ze dan voorzichtig op een rooster om helemaal af te koelen.",
+          "type": "Chaos Alert",
+          "tip": "Warm zijn ze nog breekbaar. Te vroeg optillen = spritsen-puzzel. Even geduld."
+        },
+        {
+          "werkwoord": "Dip",
+          "beschrijving": "Smelt de chocolade au bain-marie of in korte stootjes in de magnetron. Dip een uiteinde van elk koekje erin en strooi er eventueel pistache of hagelslag over.",
+          "type": "Bubbly Tip",
+          "tip": "Leg ze terug op bakpapier tot de chocolade hard is. Koelkast mag, dan gaat het sneller."
+        },
+        {
+          "werkwoord": "Geniet",
+          "beschrijving": "Serveer bij koffie of thee, of doe ze in een mooi blik of zakje als cadeautje.",
+          "type": "Bubbly Tip",
+          "tip": "Scheve S of een streep met een bocht? Proud Disaster™-spritsen smaken precies even boterig."
+        }
+      ]
+    }
+  ],
+  "bewaren": "In een goed afgesloten blik op kamertemperatuur blijven ze 1 à 2 weken bros. Met chocoladerand liever koel en droog bewaren.",
+  "variaties": [
+    "Chocolade-spritsen: vervang 25 g bloem door cacaopoeder",
+    "Citroen-spritsen: rasp er de schil van een halve citroen door",
+    "Kerst-spritsen: een snufje kaneel en speculaaskruiden door het deeg",
+    "Jam-spritsen: spuit rondjes en druk er na het bakken een likje jam in",
+    "Tweekleurig: vul de spuitzak met een streep vanille- en een streep chocoladedeeg"
+  ],
+  "bekentenis": "Wist je dat spritsen hun naam danken aan het Duitse woord 'spritzen', spuiten? Vroeger perste men het deeg door een koekjespers of spuitmolen. In Duitsland horen ze bij elke kerstkoekjestrommel. Mijn eigen Proud Disaster: mijn eerste spritsen gingen er te warm in. Mijn sterren werden plat en rond. Ik noemde ze 'boterwolkjes' en ze waren binnen een uur op.",
+  "mantra": "Zachte boter, kort mengen, eerst koelen. Dan blijven je ribbels staan.",
+  "bron": [
+    "BRON (soft): klassiek Hollands basisrecept spritsen (roomboter, poedersuiker, eiwit, bloem), in eigen woorden; vergeleken met o.a. Miljuschka — Basisrecept voor spritsen — https://miljuschka.nl/klassieke-spritsen-basisrecept-voor-koekjes/ en Rutger bakt — Spritsen — https://rutgerbakt.nl/koek-recepten/spritsen-recept/",
+    "FA-QQ2Q27 (fien-v15-19) — tekstwens zonder foto; hoeveelheden en tijden zijn richtlijn, geen wet."
+  ],
+  "pakket": {
+    "pakketVersie": 1,
+    "status": "concept",
+    "post": {
+      "eersteZin": "Boterkoekjes uit de spuitzak, met een chocoladerandje. Mijn kerstklassieker! 🍪",
+      "caption": "Boterkoekjes uit de spuitzak, met een chocoladerandje. Mijn kerstklassieker! 🍪\n\nZachte boter, poedersuiker, een vleugje vanille.\n\nStrepen, rondjes of S-jes: alles mag.\n\nEerlijk is eerlijk: mijn eerste spritsen gingen te warm de oven in.\n\nMijn mooie sterren werden plat en rond. Proud Disaster™. 💛\n\nIk noemde ze boterwolkjes. Binnen een uur waren ze op.\n\nZachte boter, kort mengen, eerst koelen.\n\nEn jij: puur, met chocolade of met jam? Vertel het me hieronder! 👇\n\nWil je het recept? Zet 'RECEPT' in de reacties. 💌",
+      "fotoIdee": "Carrousel: 1) het spuiten van de ribbels op de bakplaat, 2) de lichtgouden spritsen op het rooster, 3) een stapeltje met chocoladerand in een kerstblik.",
+      "altTekst": "Gestreepte spritsen met een chocoladerand en pistache op bakpapier naast een kerstblik."
+    },
+    "story": [
+      {
+        "frame": 1,
+        "tekst": "Vandaag bak ik spritsen, de klassieker uit de spuitzak! 🍪",
+        "beeld": "Kom met zachte boter, poedersuiker en vanille op het aanrecht.",
+        "sticker": "emoji-slider",
+        "stickerTekst": "Hoe dol ben jij op spritsen?"
+      },
+      {
+        "frame": 2,
+        "tekst": "Strepen of S-jes spuiten?",
+        "beeld": "Je handen die de spuitzak over het bakpapier bewegen.",
+        "sticker": "poll",
+        "stickerTekst": "Strepen / S-jes"
+      },
+      {
+        "frame": 3,
+        "tekst": "Eerst 15 minuten de koelkast in, dan pas de oven",
+        "beeld": "De plaat met gespoten spritsen die de koelkast in gaat.",
+        "sticker": "geen"
+      },
+      {
+        "frame": 4,
+        "tekst": "Lichtgoud en bros. En nu: dippen!",
+        "beeld": "Close-up van een koekje dat in gesmolten chocolade wordt gedoopt.",
+        "sticker": "geen"
+      },
+      {
+        "frame": 5,
+        "tekst": "Klaar voor de koffie. Recept? 👇",
+        "beeld": "Een kopje koffie met een paar spritsen op een schoteltje.",
+        "sticker": "vraag",
+        "stickerTekst": "Typ 'ja' en ik deel het!"
+      }
+    ],
+    "hashtags": [
+      "#ProudDisaster",
+      "#bubblybakery",
+      "#spritsen",
+      "#koekjesbakken",
+      "#kerstkoekjes",
+      "#zelfgebakken",
+      "#bakkenmetliefde",
+      "#Hollandsekoekjes",
+      "#butterCookies",
+      "#christmasbaking",
+      "#homebaking"
+    ],
+    "boodschappen": [
+      {
+        "afdeling": "Zuivel & eieren",
+        "items": [
+          "Roomboter (200 g)",
+          "Ei (1, alleen het eiwit)"
+        ]
+      },
+      {
+        "afdeling": "Brood & bakken",
+        "items": [
+          "Bloem (250 g)",
+          "Poedersuiker (100 g)",
+          "Vanille-extract (1 tl) of ½ vanillestokje",
+          "Pure chocolade (100 g, optioneel)",
+          "Hagelslag (handje, optioneel)"
+        ]
+      },
+      {
+        "afdeling": "Noten & gedroogd fruit",
+        "items": [
+          "Pistachenoten (handje, optioneel)"
+        ]
+      },
+      {
+        "afdeling": "Al in huis?",
+        "items": [
+          "Zout",
+          "Bakpapier"
+        ]
+      }
+    ],
+    "tip": "Film het spuiten van dichtbij. Die ribbels die uit de spuitmond komen zijn superfijn om naar te kijken."
+  }
+}
