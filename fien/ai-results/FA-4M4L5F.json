@@ -1,0 +1,231 @@
+{
+  "fienrecept": 1,
+  "_uitleg": "Fien AI uitwerking FA-4M4L5F Energierepen. Alleen een foto van een bakboekpagina 'Energierepen' (blz. 144), zonder tekstwens. Hoeveelheden, vorm, temperatuur en tijden volgen die pagina; tekst en tips in eigen woorden. Nieuw recept; verwant aan Havermout Honing Traybake en Granola in Alles wat je al hebt. Bubbly 3×3. Geen prijzen, geen allergie- of gezondheidsclaims.",
+  "verzoek": "FA-4M4L5F",
+  "titel": "Energierepen met havermout en pindakaas",
+  "ondertitel": "Rijkgevulde havermoutrepen met honing, pinda's en gedroogd fruit, met chocoladestrepen als je wilt. Voor 8 repen: 20 minuten werk, 20 minuten oven en 1 uur afkoelen",
+  "tags": [
+    "energierepen",
+    "havermoutrepen",
+    "havermout",
+    "pindakaas",
+    "honing",
+    "gedroogd fruit",
+    "tussendoortje",
+    "onderweg",
+    "traybake"
+  ],
+  "ingredienten": [
+    "150 g havermoutvlokken",
+    "75 g roomboter",
+    "75 g pindakaas",
+    "75 g vloeibare honing",
+    "100 g ongezouten pinda's",
+    "50 g (gele) rozijnen",
+    "50 g gedroogde cranberry's",
+    "50 g gedroogde abrikozen",
+    "25 g pompoenpitten",
+    "1 tl kaneel",
+    "een snuf zout",
+    "Extra boter en bloem voor de vorm",
+    "Optioneel: 50 g pure chocolade voor de strepen"
+  ],
+  "benodigdheden": [
+    "Vierkant bakblik van 20 × 20 cm",
+    "Bakpapier",
+    "Weegschaal",
+    "Snijplank en scherp mes",
+    "Ruime pan",
+    "Stevige spatel",
+    "Kommetje en lepeltje voor de chocolade (optioneel)"
+  ],
+  "fases": [
+    {
+      "naam": "HAKKEN & MENGEN",
+      "doel": "een plakkerige, goed gemengde havermoutmassa met in elke hap iets lekkers.",
+      "stappen": [
+        {
+          "werkwoord": "Verwarm",
+          "beschrijving": "Verwarm de oven voor op 180 °C. Vet het bakblik in met boter, leg een vierkantje bakpapier op de bodem en bestuif de randen met bloem.",
+          "type": "Bubbly Tip",
+          "tip": "Laat het bakpapier aan twee kanten uitsteken. Dan til je straks alles in één keer uit de vorm."
+        },
+        {
+          "werkwoord": "Hak",
+          "beschrijving": "Hak de pinda's, abrikozen, cranberry's en rozijnen in kleine stukjes.",
+          "type": "Chaos Alert",
+          "tip": "Grote brokken = repen die precies daar breken. Klein hakken houdt de boel bij elkaar."
+        },
+        {
+          "werkwoord": "Smelt",
+          "beschrijving": "Smelt de boter met de pindakaas, honing, kaneel en het zout op laag vuur, al roerend. Haal de pan van het vuur en schep de havermout, pinda's, het fruit en de pompoenpitten er grondig door.",
+          "type": "Bubbly Tip",
+          "tip": "Zet de pot op de weegschaal en lepel er 75 g uit. Zo hoef je pindakaas en honing niet af te meten in plakkerige kommetjes."
+        }
+      ]
+    },
+    {
+      "naam": "AANDRUKKEN & BAKKEN",
+      "doel": "een stevige, goudbruine plaat die je netjes in repen snijdt.",
+      "stappen": [
+        {
+          "werkwoord": "Druk",
+          "beschrijving": "Schep het mengsel in de bakvorm en duw het met een spatel stevig en gelijkmatig plat, ook in de hoeken.",
+          "type": "Chaos Alert",
+          "tip": "Losjes verdeeld = granola in plaats van repen. Echt even goed duwen dus."
+        },
+        {
+          "werkwoord": "Bak",
+          "beschrijving": "Bak de plaat 20 minuten in het midden van de oven, tot de bovenkant goudbruin is.",
+          "type": "Bubbly Tip",
+          "tip": "Donkere rozijnen kleuren in de oven nog donkerder. Met gele rozijnen blijft het mooier."
+        },
+        {
+          "werkwoord": "Snijd",
+          "beschrijving": "Haal de vorm uit de oven en snijd het warme mengsel met een scherp mes meteen in 8 repen. Laat ze in de vorm zitten.",
+          "type": "Chaos Alert",
+          "tip": "Wacht je tot ze koud zijn, dan verkruimelen ze onder je mes. Nu snijden, straks pas eruit halen."
+        }
+      ]
+    },
+    {
+      "naam": "AFKOELEN & AFWERKEN",
+      "doel": "repen die heel blijven, met een vrolijk chocoladestreepje als je wilt.",
+      "stappen": [
+        {
+          "werkwoord": "Koel",
+          "beschrijving": "Laat de repen ongeveer 1 uur in de vorm helemaal afkoelen en haal ze er dan pas uit.",
+          "type": "Chaos Alert",
+          "tip": "Warm zijn ze nog zacht en breekbaar. Handen op je rug en even wachten."
+        },
+        {
+          "werkwoord": "Versier",
+          "beschrijving": "Smelt eventueel de chocolade au bain-marie of in korte stootjes in de magnetron. Trek met een lepeltje zigzagstrepen over de afgekoelde repen en laat ze hard worden.",
+          "type": "Bubbly Tip",
+          "tip": "Liever dippen? Doop de repen voor de helft in chocolade en smelt dan 100 g in plaats van 50 g."
+        },
+        {
+          "werkwoord": "Verpak",
+          "beschrijving": "Leg de repen in een trommel, of wikkel ze per stuk in bakpapier met een lintje eromheen.",
+          "type": "Bubbly Tip",
+          "tip": "Toch een reep gebroken? Proud Disaster™: verkruimel hem over de yoghurt en noem het granola."
+        }
+      ]
+    }
+  ],
+  "bewaren": "In een goed afgesloten trommel op kamertemperatuur, met een velletje bakpapier tussen de lagen. Met chocolade liever koel en droog.",
+  "variaties": [
+    "Met amandelen of pecannoten in plaats van pinda's",
+    "Dadel-repen: vervang de abrikozen door fijngehakte dadels",
+    "Winterse repen: gebruik speculaaskruiden in plaats van kaneel",
+    "Dubbel chocolade: dip de onderkant en trek strepen over de bovenkant",
+    "Kleine hapjes: snijd de plaat in 16 blokjes voor bij de koffie"
+  ],
+  "bekentenis": "Wist je dat de Britten hun haverreep een 'flapjack' noemen? Bij Shakespeare kwam dat woord al voorbij, maar toen was het nog heel ander gebak. Pas in 1935 dook het op voor iets met haver. In Amerika krijg je met diezelfde naam gewoon een pannenkoek. En eerlijk: een haverreep die uit elkaar valt, heet bij ons geen mislukking. Dat is granola met een Proud Disaster-verleden.",
+  "mantra": "Stevig duwen, warm snijden, koud pas pakken. Dan blijft je reep een reep.",
+  "bron": [
+    "BRON (soft): bakboekpagina 'Energierepen' (blz. 144; boektitel niet zichtbaar), in eigen woorden uitgewerkt",
+    "Weetje over flapjack: Wikipedia — Flapjack (oat bar) — https://en.wikipedia.org/wiki/Flapjack_(oat_bar)",
+    "FA-4M4L5F (fien-v15-19) — hoeveelheden en tijden zijn richtlijn, geen wet."
+  ],
+  "pakket": {
+    "pakketVersie": 1,
+    "status": "concept",
+    "post": {
+      "eersteZin": "Snijden terwijl ze nog warm zijn. Dat is het hele geheim van deze repen! 🍯",
+      "caption": "Snijden terwijl ze nog warm zijn. Dat is het hele geheim van deze repen! 🍯\n\nHavermout, pindakaas, honing en een flinke hand gedroogd fruit.\n\nAlles in één pan, stevig aanduwen en de oven in.\n\nDan komt het lastigste stuk: afblijven tot ze koud zijn. 🙈\n\nValt er toch eentje uit elkaar? Dat heet hier geen mislukking.\n\nDat is granola met een Proud Disaster™-verleden. 💛\n\nIk trek er graag nog wat chocoladestrepen overheen.\n\nEn jij: met chocolade of zonder? Vertel het me hieronder! 👇\n\nWil je het recept? Zet 'RECEPT' in de reacties. 💌",
+      "fotoIdee": "Carrousel: 1) stapeltje repen met chocoladestrepen, 2) het warme mengsel dat je in repen snijdt, 3) een reep in bakpapier met een lintje.",
+      "altTekst": "Stapeltje havermoutrepen met pinda's, gedroogd fruit en strepen pure chocolade op bakpapier."
+    },
+    "story": [
+      {
+        "frame": 1,
+        "tekst": "Dit ga ik vandaag bakken: energierepen! 🍯",
+        "beeld": "Je eigen inspiratiefoto van de energierepen.",
+        "sticker": "emoji-slider",
+        "stickerTekst": "Hoeveel trek heb jij?"
+      },
+      {
+        "frame": 2,
+        "tekst": "Alles in één pan. Roeren maar!",
+        "beeld": "Boter, pindakaas en honing die samen smelten, daarna de havermout erbij.",
+        "sticker": "geen"
+      },
+      {
+        "frame": 3,
+        "tekst": "Stevig aanduwen, anders wordt het granola",
+        "beeld": "Je spatel die het mengsel plat duwt in de bakvorm.",
+        "sticker": "geen"
+      },
+      {
+        "frame": 4,
+        "tekst": "Chocoladestrepen erover?",
+        "beeld": "Close-up van het lepeltje dat zigzagstrepen over de repen trekt.",
+        "sticker": "poll",
+        "stickerTekst": "Ja, altijd / Liever zonder"
+      },
+      {
+        "frame": 5,
+        "tekst": "Klaar voor onderweg. Recept? 👇",
+        "beeld": "Een reep in bakpapier met een lintje, naast je tas of een kop koffie.",
+        "sticker": "vraag",
+        "stickerTekst": "Typ 'ja' en ik deel het!"
+      }
+    ],
+    "hashtags": [
+      "#ProudDisaster",
+      "#bubblybakery",
+      "#energierepen",
+      "#havermoutrepen",
+      "#pindakaas",
+      "#tussendoortje",
+      "#zelfgebakken",
+      "#bakkenmetliefde",
+      "#oatbars",
+      "#homebaking",
+      "#easybaking"
+    ],
+    "boodschappen": [
+      {
+        "afdeling": "Zuivel & eieren",
+        "items": [
+          "Roomboter (75 g, plus een klontje voor de vorm)"
+        ]
+      },
+      {
+        "afdeling": "Noten & gedroogd fruit",
+        "items": [
+          "Ongezouten pinda's (100 g)",
+          "Gele rozijnen (50 g)",
+          "Gedroogde cranberry's (50 g)",
+          "Gedroogde abrikozen (50 g)",
+          "Pompoenpitten (25 g)"
+        ]
+      },
+      {
+        "afdeling": "Houdbaar & potten",
+        "items": [
+          "Havermoutvlokken (150 g)",
+          "Pindakaas (75 g)",
+          "Vloeibare honing (75 g)"
+        ]
+      },
+      {
+        "afdeling": "Brood & bakken",
+        "items": [
+          "Pure chocolade (50 g, optioneel)"
+        ]
+      },
+      {
+        "afdeling": "Al in huis?",
+        "items": [
+          "Kaneel (1 tl)",
+          "Zout (snuf)",
+          "Bloem (beetje, voor de vorm)",
+          "Bakpapier"
+        ]
+      }
+    ],
+    "tip": "Film het snijden van dichtbij, terwijl de plaat nog warm is. Dat is het lekkerste moment om naar te kijken."
+  }
+}
