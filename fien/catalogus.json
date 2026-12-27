@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-17T08:38:56Z",
+ "gemaakt": "2026-12-27T09:03:21Z",
  "recepten": [
   {
    "naam": "Aardbeienslagroom",
@@ -149,6 +149,13 @@
     "site"
    ],
    "site": "https://bubblybakery.nl/recepten/dotcakes-met-discodip/"
+  },
+  {
+   "naam": "Energierepen met havermout en pindakaas",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-4M4L5F"
   },
   {
    "naam": "Frambozen-Witte Chocolade Blondies",
@@ -612,6 +619,13 @@
     "site"
    ],
    "site": "https://bubblybakery.nl/blog/deeg-plakt-aan-handen/"
+  },
+  {
+   "naam": "Energierepen die uit elkaar vallen? Zo los je het op",
+   "waar": [
+    "app"
+   ],
+   "app": "FA-4ME35T"
   },
   {
    "naam": "Frisse Appelcake met glans",
